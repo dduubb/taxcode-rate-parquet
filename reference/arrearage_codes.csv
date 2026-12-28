@@ -1,0 +1,61 @@
+tax_code,tax_year_owed,original_tax_code,municipality_agency,basis
+10421,2020,10021,030030000,All local agencies match the original code in the year owed
+16413,1997,,,To review; no code with the same last two digits has the arrearage agency
+16417,2020,,030020000,To review; 16017 or 16117 (TIF) have the same agencies
+16435,2020,16035,030350000,All local agencies match the original code in the year owed
+17401,2020,17001,030380000,All local agencies match the original code in the year owed
+17407,2020,17007,030380000,All local agencies match the original code in the year owed
+17411,2020,,030380000,To review; 17011 is close but its park district differs
+17417,2020,,030380000,To review; no match in the Clerk's 2020 file. The office's ArrearageManualAdd sheet lists 17017
+17421,2020,17021,030380000,All local agencies match the original code in the year owed
+17427,2020,,030380000,To review; 17027 is close but its park district differs
+17431,2020,,030380000,To review; no match in the Clerk's 2020 file. The office's ArrearageManualAdd sheet lists 17031
+17437,2020,,030380000,To review; 17037 is close but its park district differs
+17441,2020,17041,030380000,All local agencies match the original code in the year owed
+17442,2020,17042,030380000,All local agencies match the original code in the year owed
+17451,2020,17051,030380000,All local agencies match the original code in the year owed
+17461,2020,17061,030380000,All local agencies match the original code in the year owed
+17471,2020,,030380000,To review; no match in the Clerk's 2020 file. The office's ArrearageManualAdd sheet lists 17071
+20401,1995,,,To review; no code with the same last two digits has the arrearage agency
+21401,2006,,031300000,To review; no code with the same last two digits has the arrearage agency
+21449,2020,21049,030720000,All local agencies match the original code in the year owed
+21496,1998,21196,031300000,"The arrearage agency is on the original code in the year owed, and on no other candidate"
+22428,2020,22028,030290000,All local agencies match the original code in the year owed
+22438,2020,,030290000,To review; no match in the Clerk's 2020 file. The office's ArrearageManualAdd sheet lists 22038
+22444,2020,22044,020130000,All local agencies match the original code in the year owed
+22445,2020,22045,020130000,All local agencies match the original code in the year owed
+23443,1997,23043,020140000,"The arrearage agency is on the original code in the year owed, and on no other candidate"
+24411,2020,,030830000,To review; 24011 or 24111 (TIF) have the same agencies
+24413,2020,24013,030830000,All local agencies match the original code in the year owed
+24415,2020,24015,030700000,All local agencies match the original code in the year owed
+24416,2020,24016,030700000,All local agencies match the original code in the year owed
+24420,1997,24020,030810000,"The arrearage agency is on the original code in the year owed, and on no other candidate"
+24423,2020,24023,031170000,All local agencies match the original code in the year owed
+24425,2020,24025,031170000,All local agencies match the original code in the year owed
+24426,2020,24026,031170000,All local agencies match the original code in the year owed
+24427,2020,24027,031170000,All local agencies match the original code in the year owed
+24433,2020,,031170000,To review; no match in the Clerk's 2020 file. The office's ArrearageManualAdd sheet lists 24033
+24435,2020,,031170000,To review; no match in the Clerk's 2020 file. The office's ArrearageManualAdd sheet lists 24035
+24436,2020,24136,031170000,All local agencies match the original code in the year owed
+24437,2020,,031170000,To review; no match in the Clerk's 2020 file. The office's ArrearageManualAdd sheet lists 24037
+24446,2020,,031170000,To review; no match in the Clerk's 2020 file. The office's ArrearageManualAdd sheet lists 24046
+24456,2020,,031170000,To review; no code with the same last two digits has the same agencies
+25401,2017,,,To review; no code with the same last two digits has the arrearage agency
+25429,2020,25029,030880000,All local agencies match the original code in the year owed
+25490,2020,25190,020160000,All local agencies match the original code in the year owed
+30411,2009,30011,030990000,"The arrearage agency is on the original code in the year owed, and on no other candidate"
+31401,2006,,031300000,To review; no code with the same last two digits has the arrearage agency
+32413,2019,32013,031270000,All agencies match the original code in the year owed
+32436,2007,32036,030740000,"The arrearage agency is on the original code in the year owed, and on no other candidate"
+35403,2020,35003,031240000,All local agencies match the original code in the year owed
+35409,2020,35009,031120000,All local agencies match the original code in the year owed
+35411,2020,,031150000,To review; 35011 or 35111 (TIF) have the same agencies
+35413,2020,35013,030580000,All local agencies match the original code in the year owed
+35421,2020,,031150000,To review; no code with the same last two digits has the same agencies
+35431,2020,,031150000,To review; no match in the Clerk's 2020 file. The office's ArrearageManualAdd sheet lists 35031
+35432,2020,35032,031150000,All local agencies match the original code in the year owed
+35435,2020,35035,030500000,All local agencies match the original code in the year owed
+35441,2020,,031150000,To review; no code with the same last two digits has the same agencies
+35484,2020,35084,030500000,All local agencies match the original code in the year owed
+39473,2010,39073,030970000,"The arrearage agency is on the original code in the year owed, and on no other candidate"
+73404,2003,73004,030210000,"The arrearage agency is on the original code in the year owed, and on no other candidate"

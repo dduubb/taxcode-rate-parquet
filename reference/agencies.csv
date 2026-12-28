@@ -1,0 +1,1003 @@
+agency_number,kind,short_name,full_name
+020060000,municipality,Cicero,Town of Cicero
+030010000,municipality,Alsip,Village of Alsip
+030020000,municipality,Arlington Heights,Village of Arlington Heights
+030030000,municipality,Barrington,Village of Barrington
+030040000,municipality,Barrington Hills,Village of Barrington Hills
+030050000,municipality,Bartlett,Village of Bartlett
+030060000,municipality,Bedford Park,Village of Bedford Park
+030070000,municipality,Bellwood,Village of Bellwood
+030080000,municipality,Bensenville,Village of Bensenville
+030090000,municipality,Berkeley,Village of Berkeley
+030100000,municipality,Berwyn,City of Berwyn
+030110000,municipality,Blue Island,City of Blue Island
+030120000,municipality,Bridgeview,Village of Bridgeview
+030130000,municipality,Broadview,Village of Broadview
+030140000,municipality,Brookfield,Village of Brookfield
+030150000,municipality,Buffalo Grove,Village of Buffalo Grove
+030160000,municipality,Burbank,City of Burbank
+030170000,municipality,Burnham,Village of Burnham
+030180000,municipality,Burr Ridge,Village of Burr Ridge
+030190000,municipality,Calumet City,City of Calumet City
+030200000,municipality,Calumet Park,Village of Calumet Park
+030210000,municipality,Chicago,City of Chicago
+030220000,municipality,Chicago Heights,City of Chicago Heights
+030230000,municipality,Chicago Ridge,Village of Chicago Ridge
+030240000,municipality,Country Club Hills,City of Country Club Hills
+030250000,municipality,Countryside,City of Countryside
+030260000,municipality,Crestwood,Village of Crestwood
+030270000,municipality,Deer Park,Village of Deer Park
+030280000,municipality,Deerfield,Village of Deerfield
+030290000,municipality,Des Plaines,City of Des Plaines
+030300000,municipality,Dixmoor,Village of Dixmoor
+030310000,municipality,Dolton,Village of Dolton
+030320000,municipality,East Dundee,Village of East Dundee
+030330000,municipality,East Hazel Crest,Village of East Hazel Crest
+030340000,municipality,Elgin,City of Elgin
+030350000,municipality,Elk Grove Village,Village of Elk Grove Village
+030360000,municipality,Elmhurst,City of Elmhurst
+030370000,municipality,Elmwood Park,Village of Elmwood Park
+030380000,municipality,Evanston,City of Evanston
+030390000,municipality,Evergreen Park,Village of Evergreen Park
+030400000,municipality,Flossmoor,Village of Flossmoor
+030410000,municipality,Ford Heights,Village of Ford Heights
+030420000,municipality,Forest Park,Village of Forest Park
+030430000,municipality,Forest View,Village of Forest View
+030440000,municipality,Frankfort,Village of Frankfort
+030450000,municipality,Franklin Park,Village of Franklin Park
+030460000,municipality,Glencoe,Village of Glencoe
+030470000,municipality,Glenview,Village of Glenview
+030480000,municipality,Glenwood,Village of Glenwood
+030490000,municipality,Golf,Village of Golf
+030500000,municipality,Hanover Park,Village of Hanover Park
+030510000,municipality,Harvey,City of Harvey
+030520000,municipality,Harwood Heights,Village of Harwood Heights
+030530000,municipality,Hazel Crest,Village of Hazel Crest
+030540000,municipality,Hickory Hills,City of Hickory Hills
+030550000,municipality,Hillside,Village of Hillside
+030560000,municipality,Hinsdale,Village of Hinsdale
+030570000,municipality,Hodgkins,Village of Hodgkins
+030580000,municipality,Hoffman Estates,Village of Hoffman Estates
+030585000,municipality,Homer Glen,Village of Homer Glen
+030590000,municipality,Hometown,City of Hometown
+030600000,municipality,Homewood,Village of Homewood
+030610000,municipality,Indian Head Park,Village of Indian Head Park
+030630000,municipality,Inverness,Village of Inverness
+030640000,municipality,Justice,Village of Justice
+030650000,municipality,Kenilworth,Village of Kenilworth
+030660000,municipality,La Grange,Village of La Grange
+030670000,municipality,La Grange Park,Village of La Grange Park
+030680000,municipality,Lansing,Village of Lansing
+030690000,municipality,Lemont,Village of Lemont
+030700000,municipality,Lincolnwood,Village of Lincolnwood
+030710000,municipality,Lynwood,Village of Lynwood
+030720000,municipality,Lyons,Village of Lyons
+030730000,municipality,Markham,City of Markham
+030740000,municipality,Matteson,Village of Matteson
+030750000,municipality,Maywood,Village of Maywood
+030760000,municipality,McCook,Village of McCook
+030770000,municipality,Melrose Park,Village of Melrose Park
+030780000,municipality,Merrionette Park,Village of Merrionette Park
+030800000,municipality,Midlothian,Village of Midlothian
+030810000,municipality,Morton Grove,Village of Morton Grove
+030820000,municipality,Mount Prospect,Village of Mount Prospect
+030830000,municipality,Niles,Village of Niles
+030840000,municipality,Norridge,Village of Norridge
+030850000,municipality,Northlake,City of Northlake
+030860000,municipality,North Riverside,Village of North Riverside
+030870000,municipality,Northbrook,Village of Northbrook
+030880000,municipality,Northfield,Village of Northfield
+030890000,municipality,Oak Brook,Village of Oak Brook
+030900000,municipality,Oak Forest,City of Oak Forest
+030910000,municipality,Oak Lawn,Village of Oak Lawn
+030920000,municipality,Oak Park,Village of Oak Park
+030930000,municipality,Olympia Fields,Village of Olympia Fields
+030940000,municipality,Orland Hills,Village of Orland Hills
+030950000,municipality,Orland Park,Village of Orland Park
+030960000,municipality,Palatine,Village of Palatine
+030970000,municipality,Palos Heights,City of Palos Heights
+030980000,municipality,Palos Hills,City of Palos Hills
+030990000,municipality,Palos Park,Village of Palos Park
+031000000,municipality,Park Forest,Village of Park Forest
+031010000,municipality,Park Ridge,City of Park Ridge
+031020000,municipality,Phoenix,Village of Phoenix
+031030000,municipality,Posen,Village of Posen
+031040000,municipality,Prospect Heights,City of Prospect Heights
+031050000,municipality,Richton Park,Village of Richton Park
+031060000,municipality,River Forest,Village of River Forest
+031070000,municipality,River Grove,Village of River Grove
+031080000,municipality,Riverdale,Village of Riverdale
+031090000,municipality,Riverside,Village of Riverside
+031100000,municipality,Robbins,Village of Robbins
+031110000,municipality,Rolling Meadows,City of Rolling Meadows
+031120000,municipality,Roselle,Village of Roselle
+031130000,municipality,Rosemont,Village of Rosemont
+031140000,municipality,Sauk Village,Village of Sauk Village
+031150000,municipality,Schaumburg,Village of Schaumburg
+031160000,municipality,Schiller Park,Village of Schiller Park
+031170000,municipality,Skokie,Village of Skokie
+031180000,municipality,South Barrington,Village of South Barrington
+031190000,municipality,South Chicago Heights,Village of South Chicago Heights
+031200000,municipality,South Holland,Village of South Holland
+031210000,municipality,Steger,Village of Steger
+031220000,municipality,Stickney,Village of Stickney
+031230000,municipality,Stone Park,Village of Stone Park
+031240000,municipality,Streamwood,Village of Streamwood
+031250000,municipality,Summit,Village of Summit
+031260000,municipality,Thornton,Village of Thornton
+031270000,municipality,Tinley Park,Village of Tinley Park
+031280000,municipality,University Park,Village of University Park
+031290000,municipality,Westchester,Village of Westchester
+031300000,municipality,Western Springs,Village of Western Springs
+031310000,municipality,Wheeling,Village of Wheeling
+031320000,municipality,Willow Springs,Village of Willow Springs
+031330000,municipality,Wilmette,Village of Wilmette
+031340000,municipality,Winnetka,Village of Winnetka
+031350000,municipality,Worth,Village of Worth
+040030000,primary_school,School District C C 15,School District C C 15
+040040000,primary_school,Sch Dist 21 Wheeling Comm Consolidated,Sch Dist 21 Wheeling Comm Consolidated
+040050000,primary_school,School Dist 23 Prospect Heights,School Dist 23 Prospect Heights
+040070000,primary_school,School District 25,School District 25
+040080000,primary_school,School District 26,School District 26
+040090000,primary_school,School District 27,School District 27
+040100000,primary_school,School District 28,School District 28
+040110000,primary_school,School District 29,School District 29
+040120000,primary_school,School District 30,School District 30
+040130000,primary_school,School District 31,School District 31
+040140000,primary_school,School District C C 34,School District C C 34
+040150000,primary_school,Sch District 35,Sch District 35
+040160000,primary_school,Sch District 36,Sch District 36
+040170000,primary_school,Sch District 37,Sch District 37
+040180000,primary_school,Sch District 38,Sch District 38
+040190000,primary_school,Sch District 39,Sch District 39
+040210000,primary_school,School District C C 54,School District C C 54
+040220000,primary_school,School District 57,School District 57
+040230000,primary_school,School District C C 59,School District C C 59
+040240000,primary_school,School District C C 62,School District C C 62
+040250000,primary_school,School District 63,School District 63
+040260000,primary_school,School District C C 64,School District C C 64
+040270000,primary_school,School District C C 65,School District C C 65
+040280000,primary_school,School District 67,School District 67
+040290000,primary_school,School District 68,School District 68
+040300000,primary_school,School District 69,School District 69
+040310000,primary_school,School District 70,School District 70
+040320000,primary_school,School District 71,School District 71
+040330000,primary_school,School District 72,School District 72
+040340000,primary_school,School District 73,School District 73
+040350000,primary_school,School District 73 1/2,School District 73 1/2
+040360000,primary_school,School District 74,School District 74
+040370000,primary_school,School District 78,School District 78
+040380000,primary_school,School District 79,School District 79
+040390000,primary_school,School District 80,School District 80
+040400000,primary_school,School District 81,School District 81
+040410000,primary_school,School District 83,School District 83
+040420000,primary_school,School District 84,School District 84
+040430000,primary_school,School District 84 1/2,School District 84 1/2
+040440000,primary_school,School District 85,School District 85
+040450000,primary_school,School District 85 1/2,School District 85 1/2
+040460000,primary_school,School District 86,School District 86
+040470000,primary_school,School District 87,School District 87
+040480000,primary_school,School District 88,School District 88
+040490000,primary_school,School District 89,School District 89
+040500000,primary_school,School District 90,School District 90
+040510000,primary_school,School District 91,School District 91
+040520000,primary_school,School District 92,School District 92
+040530000,primary_school,School District 92 1/2,School District 92 1/2
+040540000,primary_school,School District 93,School District 93
+040550000,primary_school,School District 94,School District 94
+040560000,primary_school,School District 95,School District 95
+040570000,primary_school,School District 96,School District 96
+040580000,primary_school,School District 97,School District 97
+040590000,primary_school,School District 98,School District 98
+040600000,primary_school,School District 99,School District 99
+040610000,primary_school,School District 100,School District 100
+040620000,primary_school,School District 101,School District 101
+040630000,primary_school,School District 102,School District 102
+040640000,primary_school,School District 103,School District 103
+040650000,primary_school,School District 104,School District 104
+040660000,primary_school,School District 105,School District 105
+040670000,primary_school,School District 106,School District 106
+040680000,primary_school,School District 107,School District 107
+040690000,primary_school,School District C C 108,School District C C 108
+040700000,primary_school,School District 109,School District 109
+040710000,primary_school,School District 110,School District 110
+040720000,primary_school,School District 111,School District 111
+040740000,primary_school,Combined School District C.C No.113A,Combined School District C.C No.113A
+040750000,primary_school,School District 117,School District 117
+040760000,primary_school,School District C C 118,School District C C 118
+040770000,primary_school,School District 122,School District 122
+040780000,primary_school,School District 123,School District 123
+040790000,primary_school,School District 124,School District 124
+040800000,primary_school,School District 125,School District 125
+040810000,primary_school,School District 126,School District 126
+040820000,primary_school,School District 127,School District 127
+040830000,primary_school,School District 127 1/2,School District 127 1/2
+040840000,primary_school,School District 128,School District 128
+040850000,primary_school,School District 130,School District 130
+040860000,primary_school,School District 132,School District 132
+040870000,primary_school,"School District #133","School District #133"
+040880000,primary_school,School District 135,School District 135
+040920000,primary_school,School District 140,School District 140
+040930000,primary_school,School District 142,School District 142
+040940000,primary_school,School District 143,School District 143
+040950000,primary_school,School District 143 1/2,School District 143 1/2
+040960000,primary_school,School District 144,School District 144
+040970000,primary_school,School District 145,School District 145
+040980000,primary_school,School District C C 146,School District C C 146
+040990000,primary_school,School District 147,School District 147
+041000000,primary_school,School District 148,School District 148
+041010000,primary_school,School District 149,School District 149
+041020000,primary_school,School District 150,School District 150
+041030000,primary_school,School District 151,School District 151
+041040000,primary_school,School District 152,School District 152
+041050000,primary_school,School District 152 1/2,School District 152 1/2
+041060000,primary_school,School District 153,School District 153
+041070000,primary_school,School District 154,School District 154
+041080000,primary_school,School District 154 1/2,School District 154 1/2
+041090000,primary_school,School District 155,School District 155
+041100000,primary_school,School District 156,School District 156
+041110000,primary_school,School District 157,School District 157
+041115000,primary_school,School District 157-C,School District 157-C
+041120000,primary_school,School District 158,School District 158
+041130000,primary_school,School District 159,School District 159
+041140000,primary_school,School District 160,School District 160
+041150000,primary_school,School District 161,School District 161
+041160000,primary_school,School District 162,School District 162
+041170000,primary_school,School District 163,School District 163
+041180000,primary_school,School District 167,School District 167
+041190000,primary_school,School District C C 168,School District C C 168
+041200000,primary_school,School District 169,School District 169
+041210000,primary_school,School District 170,School District 170
+041220000,primary_school,School District 171,School District 171
+041230000,primary_school,School District 172,School District 172
+041250000,primary_school,School District C C 180,School District C C 180
+041260000,primary_school,School District C C 181,School District C C 181
+041270000,primary_school,School District 194,School District 194
+042010000,secondary_school,Hinsdale Township High School 86,Hinsdale Township High School 86
+042020000,secondary_school,Consolidated High School 200,Consolidated High School 200
+042030000,secondary_school,Berwyn Cicero Stickney High School 201,Berwyn Cicero Stickney High School 201
+042040000,secondary_school,Evanston Township High School 202,Evanston Township High School 202
+042050000,secondary_school,New Trier Township High School 203,New Trier Township High School 203
+042060000,secondary_school,Lyons Township High School 204,Lyons Township High School 204
+042070000,secondary_school,Thornton Township High School 205,Thornton Township High School 205
+042080000,secondary_school,Bloom Township High School 206,Bloom Township High School 206
+042090000,secondary_school,Maine Township High School 207,Maine Township High School 207
+042100000,secondary_school,Riverside Brookfield High School 208,Riverside Brookfield High School 208
+042110000,secondary_school,Proviso Township High School 209,Proviso Township High School 209
+042120000,secondary_school,Lemont Township High School 210,Lemont Township High School 210
+042125000,secondary_school,Lincolnway High School 210,Lincolnway High School 210
+042130000,secondary_school,Palatine Township High School 211,Palatine Township High School 211
+042140000,secondary_school,Community High School 212,Community High School 212
+042150000,secondary_school,Arlington Heights Twnshp H S 214,Arlington Heights Twnshp H S 214
+042160000,secondary_school,Thornton Twp Fractional High School 215,Thornton Twp Fractional High School 215
+042170000,secondary_school,Community High School 217,Community High School 217
+042180000,secondary_school,Community High School 218,Community High School 218
+042200000,secondary_school,Community High School 219,Community High School 219
+042210000,secondary_school,Community High School 220,Community High School 220
+042220000,secondary_school,Glenbrook High School District 225,Glenbrook High School District 225
+042230000,secondary_school,Rich Township High School 227,Rich Township High School 227
+042240000,secondary_school,Community High School 228,Community High School 228
+042250000,secondary_school,Community High School 229,Community High School 229
+042260000,secondary_school,Consolidated High School 230,Consolidated High School 230
+042270000,secondary_school,Community High School 231,Community High School 231
+042290000,secondary_school,Homewood Flossmoor Comm High School 233,Homewood Flossmoor Comm High School 233
+042300000,secondary_school,Community High School 234,Community High School 234
+044010000,secondary_school,School District 46,School District 46
+044020000,secondary_school,"Community Unit School District #205","Community Unit School District #205"
+044030000,secondary_school,Community Unit School District 220,Community Unit School District 220
+044060000,secondary_school,Board of Education,Board of Education
+044070000,secondary_school,School District Unit 300,School District Unit 300
+044080000,secondary_school,School District Unit 401,School District Unit 401
+020060500,tif,TIF Town of Cicero,TIF Town of Cicero
+020060501,tif,TIF Town of Cicero-Laramie/25th St,TIF Town of Cicero-Laramie/25th St
+020060502,tif,TIF Town of Cicero-54th Ave,TIF Town of Cicero-54th Ave
+020060503,tif,TIF Town of Cicero-Town Square,TIF Town of Cicero-Town Square
+020060504,tif,TIF Town of Cicero-1400 S. Laramie,TIF Town of Cicero-1400 S. Laramie
+030010500,tif,TIF Village of Alsip-123rd St,TIF Village of Alsip-123rd St
+030010501,tif,TIF Village of Alsip-123rd Pl/Cicero Ave,TIF Village of Alsip-123rd Pl/Cicero Ave
+030010502,tif,TIF Village of Alsip-Pulaski Road Corridor,TIF Village of Alsip-Pulaski Road Corridor
+030010503,tif,TIF Village of Alsip-NW Corner Cicero/I-294,TIF Village of Alsip-NW Corner Cicero/I-294
+030020500,tif,TIF-Arlington Hts-South Ctrl Business,TIF-Arlington Hts-South Ctrl Business
+030020501,tif,TIF Village of Arlington Heights-2,TIF Village of Arlington Heights-2
+030020502,tif,TIF Village of Arlington Heights-3,TIF Village of Arlington Heights-3
+030020503,tif,TIF-Village of Arlington Heights-3,TIF-Village of Arlington Heights-3
+030020504,tif,TIF Village of Arlington Hts-Golf/Arlington,TIF Village of Arlington Hts-Golf/Arlington
+030020505,tif,TIF Village of Arlington Heights-5,TIF Village of Arlington Heights-5
+030020506,tif,TIF Village of Arlington Heights-Hickory/Ken,TIF Village of Arlington Heights-Hickory/Ken
+030020507,tif,TIF Village of Arlington Heights-South Arl Hts,TIF Village of Arlington Heights-South Arl Hts
+030030500,tif,TIF Village of Barrington-Village Center,TIF Village of Barrington-Village Center
+030050500,tif,TIF Village of Bartlett,TIF Village of Bartlett
+030050501,tif,TIF Village of Bartlett-Bartlett Quarry,TIF Village of Bartlett-Bartlett Quarry
+030050502,tif,TIF Village of Bartlett-Route 59/Lake St,TIF Village of Bartlett-Route 59/Lake St
+030050503,tif,TIF Village of Bartlett-Lake St Corridor,TIF Village of Bartlett-Lake St Corridor
+030060500,tif,TIF Village of Bedford Park,TIF Village of Bedford Park
+030060501,tif,TIF Village of Bedford Park-1,TIF Village of Bedford Park-1
+030060502,tif,TIF Village of Bedford Park-2,TIF Village of Bedford Park-2
+030060503,tif,TIF Village of Bedford Park-72nd St/Cicero Ave,TIF Village of Bedford Park-72nd St/Cicero Ave
+030060504,tif,TIF-Bedford Park-Ford City West,TIF-Bedford Park-Ford City West
+030060505,tif,TIF Village of Bedford Park-Industrial,TIF Village of Bedford Park-Industrial
+030060506,tif,TIF Village of Bedford Park-65th St,TIF Village of Bedford Park-65th St
+030060507,tif,TIF Village of Bedford Park-Archer Ave,TIF Village of Bedford Park-Archer Ave
+030070500,tif,TIF Village of Bellwood-Northwest Railroad,TIF Village of Bellwood-Northwest Railroad
+030070501,tif,TIF Village of Bellwood-C&NW Project 2,TIF Village of Bellwood-C&NW Project 2
+030070502,tif,TIF Village of Bellwood-National Terminals,TIF Village of Bellwood-National Terminals
+030070503,tif,TIF Village of Bellwood-Park Place,TIF Village of Bellwood-Park Place
+030070504,tif,TIF Village of Bellwood-Central Metro,TIF Village of Bellwood-Central Metro
+030070505,tif,TIF Village of Bellwood-South,TIF Village of Bellwood-South
+030070506,tif,TIF Village of Bellwood-North,TIF Village of Bellwood-North
+030070507,tif,TIF Village of Bellwood-Addison Creek A,TIF Village of Bellwood-Addison Creek A
+030070508,tif,TIF Village of Bellwood-Addison Creek B,TIF Village of Bellwood-Addison Creek B
+030070509,tif,TIF Village of Bellwood-Addison Creek C,TIF Village of Bellwood-Addison Creek C
+030070510,tif,TIF Village of Bellwood-Addison Creek D,TIF Village of Bellwood-Addison Creek D
+030070511,tif,TIF Village of Bellwood-Central Metro 2014,TIF Village of Bellwood-Central Metro 2014
+030070512,tif,TIF Village of Bellwood-South 2014,TIF Village of Bellwood-South 2014
+030070513,tif,TIF Village of Bellwood-North 2014,TIF Village of Bellwood-North 2014
+030070514,tif,TIF Village of Bellwood-Addison Creek A-2014,TIF Village of Bellwood-Addison Creek A-2014
+030070515,tif,TIF Village of Bellwood-Addison Creek B-2014,TIF Village of Bellwood-Addison Creek B-2014
+030070516,tif,TIF Village of Bellwood-Addison Creek C-2014,TIF Village of Bellwood-Addison Creek C-2014
+030070517,tif,TIF Village of Bellwood-Addison Creek D-2014,TIF Village of Bellwood-Addison Creek D-2014
+030080500,tif,TIF Village of Bensenville-O'Hare Cargo Center,TIF Village of Bensenville-O'Hare Cargo Center
+030090500,tif,TIF Village of Berkeley-St Charles Rd,TIF Village of Berkeley-St Charles Rd
+030090501,tif,TIF Village of Berkeley-Mcdermot/St Charles2,TIF Village of Berkeley-Mcdermot/St Charles2
+030100500,tif,TIF City of Berwyn-Berwyn Theater Area,TIF City of Berwyn-Berwyn Theater Area
+030100501,tif,TIF City of Berwyn-Ogden Ave,TIF City of Berwyn-Ogden Ave
+030100502,tif,TIF City of Berwyn-Roosevelt Rd,TIF City of Berwyn-Roosevelt Rd
+030100503,tif,TIF City of Berwyn-South Berwyn Corridor,TIF City of Berwyn-South Berwyn Corridor
+030100504,tif,TIF City of Berwyn-Harlem Ave,TIF City of Berwyn-Harlem Ave
+030100505,tif,TIF City of Berwyn-Ridgeland Ave,TIF City of Berwyn-Ridgeland Ave
+030110500,tif,TIF City of Blue Island-1,TIF City of Blue Island-1
+030110501,tif,TIF City of Blue Island-2,TIF City of Blue Island-2
+030110502,tif,TIF City of Blue Island-3,TIF City of Blue Island-3
+030110503,tif,TIF City of Blue Island-4,TIF City of Blue Island-4
+030110504,tif,TIF City of Blue Island-5,TIF City of Blue Island-5
+030110505,tif,TIF City of Blue Island-6,TIF City of Blue Island-6
+030110506,tif,TIF City of Blue Island-7,TIF City of Blue Island-7
+030110507,tif,TIF City of Blue Island-8 Western Ave,TIF City of Blue Island-8 Western Ave
+030120500,tif,TIF-Village of Bridgeview,TIF-Village of Bridgeview
+030120501,tif,TIF Village of Bridgeview-Harlem Ave,TIF Village of Bridgeview-Harlem Ave
+030120502,tif,TIF Village of Bridgeview-103rd St/Harlem Ave,TIF Village of Bridgeview-103rd St/Harlem Ave
+030120503,tif,TIF Village of Bridgeview-71st St/Harlem Ave,TIF Village of Bridgeview-71st St/Harlem Ave
+030120504,tif,TIF Village of Bridgeview-103rd St/76th Ave,TIF Village of Bridgeview-103rd St/76th Ave
+030120505,tif,TIF Village of Bridgeview-79th St/Harlem Ave,TIF Village of Bridgeview-79th St/Harlem Ave
+030120506,tif,TIF Village of Bridgeview-Harlem Ave 2,TIF Village of Bridgeview-Harlem Ave 2
+030120507,tif,TIF Village of Bridgeview-Golf Dome,TIF Village of Bridgeview-Golf Dome
+030120508,tif,TIF Village of Bridgeview-Bridgeview Court,TIF Village of Bridgeview-Bridgeview Court
+030120509,tif,TIF Village of Bridgeview-78th Ave,TIF Village of Bridgeview-78th Ave
+030130500,tif,TIF Village of Broadview-Cermak Ave/17th Ave,TIF Village of Broadview-Cermak Ave/17th Ave
+030130501,tif,TIF Village of Broadview-Roosevelt Rd,TIF Village of Broadview-Roosevelt Rd
+030130502,tif,TIF Village of Broadview-27th Ave,TIF Village of Broadview-27th Ave
+030130503,tif,TIF Village of Broadview-19th Ave,TIF Village of Broadview-19th Ave
+030130504,tif,TIF Village of Broadview - 17th Av.,TIF Village of Broadview - 17th Av.
+030130505,tif,TIF Village of Broadview-Roosevelt Rd/17th,TIF Village of Broadview-Roosevelt Rd/17th
+030140500,tif,TIF Village of Brookfield-Ogden Ave,TIF Village of Brookfield-Ogden Ave
+030140501,tif,TIF Village of Brookfield-Congress Park,TIF Village of Brookfield-Congress Park
+030140502,tif,TIF Village of Brookfield-8 Corners,TIF Village of Brookfield-8 Corners
+030140503,tif,TIF Village of Brookfield-Grand Blvd,TIF Village of Brookfield-Grand Blvd
+030150500,tif,TIF Village of Buffalo Grove-Lake Cook Road,TIF Village of Buffalo Grove-Lake Cook Road
+030150501,tif,TIF Village of Buffalo Grove-Dundee Road,TIF Village of Buffalo Grove-Dundee Road
+030160500,tif,TIF-City of Burbank,TIF-City of Burbank
+030160501,tif,TIF City of Burbank-Downtown Burbank,TIF City of Burbank-Downtown Burbank
+030160502,tif,TIF City of Burbank-79th/Lavergne,TIF City of Burbank-79th/Lavergne
+030160503,tif,TIF City of Burbank-Old Barn,TIF City of Burbank-Old Barn
+030160504,tif,TIF City of Burbank-East 79th St,TIF City of Burbank-East 79th St
+030160505,tif,TIF City of Burbank-Burbank Station,TIF City of Burbank-Burbank Station
+030180500,tif,TIF-Burr Ridge-Burr Ridge Pkwy,TIF-Burr Ridge-Burr Ridge Pkwy
+030190500,tif,TIF City of Calumet City,TIF City of Calumet City
+030190501,tif,TIF City of Calumet City-2,TIF City of Calumet City-2
+030190502,tif,TIF-Calumet City-Sibley Blvd/East,TIF-Calumet City-Sibley Blvd/East
+030190503,tif,TIF-Calumet City-Torrence Ave,TIF-Calumet City-Torrence Ave
+030190504,tif,TIF City of Calumet City-River Oaks/Wentwh,TIF City of Calumet City-River Oaks/Wentwh
+030190505,tif,TIF City of Calumet City-Marble St,TIF City of Calumet City-Marble St
+030190506,tif,TIF City of Calumet City-River Oaks Mall,TIF City of Calumet City-River Oaks Mall
+030190507,tif,TIF City of Calumet City-Sibley/Torrence,TIF City of Calumet City-Sibley/Torrence
+030190508,tif,TIF City of Calumet City-159th/River Oak,TIF City of Calumet City-159th/River Oak
+030200500,tif,TIF Village of Calumet Park,TIF Village of Calumet Park
+030200501,tif,TIF Village of Calumet Park-2,TIF Village of Calumet Park-2
+030200502,tif,TIF Village of Calumet Park-3,TIF Village of Calumet Park-3
+030200503,tif,TIF Village of Calumet Park-4,TIF Village of Calumet Park-4
+030200504,tif,TIF Village of Calumet Park-5,TIF Village of Calumet Park-5
+030200505,tif,TIF Village of Calumet Park-6 Train Station,TIF Village of Calumet Park-6 Train Station
+030210500,tif,TIF City of Chicago-111th St/Kedzie Ave,TIF City of Chicago-111th St/Kedzie Ave
+030210501,tif,TIF City of Chicago-126th St/Torrence Ave,TIF City of Chicago-126th St/Torrence Ave
+030210502,tif,TIF City of Chicago-24th St/Michigan Ave,TIF City of Chicago-24th St/Michigan Ave
+030210503,tif,TIF City of Chicago-26th St/Kostner Ave,TIF City of Chicago-26th St/Kostner Ave
+030210504,tif,TIF City of Chicago-35th St/Halsted St,TIF City of Chicago-35th St/Halsted St
+030210505,tif,TIF City of Chicago-35th St/Wallace Ave,TIF City of Chicago-35th St/Wallace Ave
+030210506,tif,TIF City of Chicago-41st St/King Dr,TIF City of Chicago-41st St/King Dr
+030210507,tif,TIF City of Chicago-43rd St/Cottage Grov,TIF City of Chicago-43rd St/Cottage Grov
+030210508,tif,TIF City of Chicago-43rd St/Damen Ave,TIF City of Chicago-43rd St/Damen Ave
+030210509,tif,TIF City of Chicago-49th St/St Lawrence Ave,TIF City of Chicago-49th St/St Lawrence Ave
+030210510,tif,TIF City of Chicago-51st St/Archer Ave,TIF City of Chicago-51st St/Archer Ave
+030210511,tif,TIF City of Chicago-53rd St,TIF City of Chicago-53rd St
+030210512,tif,TIF City of Chicago-60th St/Western Ave,TIF City of Chicago-60th St/Western Ave
+030210513,tif,TIF City of Chicago-63rd St/Pulaski Ave,TIF City of Chicago-63rd St/Pulaski Ave
+030210514,tif,TIF City of Chicago-71st St/Stony Island,TIF City of Chicago-71st St/Stony Island
+030210515,tif,TIF City of Chicago-72nd St/Cicero Ave,TIF City of Chicago-72nd St/Cicero Ave
+030210516,tif,TIF City of Chicago-73rd St/Kedzie Ave,TIF City of Chicago-73rd St/Kedzie Ave
+030210517,tif,TIF City of Chicago-79th St Corridor,TIF City of Chicago-79th St Corridor
+030210518,tif,TIF City of Chicago-89th St/State St,TIF City of Chicago-89th St/State St
+030210519,tif,TIF City of Chicago-95th St/Stoney Island,TIF City of Chicago-95th St/Stoney Island
+030210520,tif,TIF City of Chicago-95th St/Stoney Island,TIF City of Chicago-95th St/Stoney Island
+030210521,tif,TIF City of Chicago-95th St/Western Ave,TIF City of Chicago-95th St/Western Ave
+030210522,tif,TIF City of Chicago-Addison Corridor North,TIF City of Chicago-Addison Corridor North
+030210523,tif,TIF City of Chicago-Addison/Kimball,TIF City of Chicago-Addison/Kimball
+030210524,tif,TIF City of Chicago-Archer Courts,TIF City of Chicago-Archer Courts
+030210525,tif,TIF City of Chicago-Archer/Central,TIF City of Chicago-Archer/Central
+030210526,tif,TIF City of Chicago-Belmont/Central,TIF City of Chicago-Belmont/Central
+030210527,tif,TIF City of Chicago-Belmont/Cicero,TIF City of Chicago-Belmont/Cicero
+030210528,tif,TIF City of Chicago-Bloomingdale/Laramie,TIF City of Chicago-Bloomingdale/Laramie
+030210529,tif,TIF City of Chicago-Bronzeville,TIF City of Chicago-Bronzeville
+030210530,tif,TIF City of Chicago-Bryn Mawr/Broadway,TIF City of Chicago-Bryn Mawr/Broadway
+030210531,tif,TIF City of Chicago-Calumet Av/Cermak Rd,TIF City of Chicago-Calumet Av/Cermak Rd
+030210532,tif,TIF City of Chicago-Canal St/Congress Av,TIF City of Chicago-Canal St/Congress Av
+030210533,tif,TIF City of Chicago-Central Loop,TIF City of Chicago-Central Loop
+030210534,tif,TIF City of Chicago-Central West,TIF City of Chicago-Central West
+030210535,tif,TIF City of Chicago-Chatham Ridge,TIF City of Chicago-Chatham Ridge
+030210536,tif,TIF City of Chicago-Chicago/Kingsbury,TIF City of Chicago-Chicago/Kingsbury
+030210537,tif,TIF City of Chicago-Chinatown,TIF City of Chicago-Chinatown
+030210538,tif,TIF City of Chicago-Cicero Ave/Archer Ave,TIF City of Chicago-Cicero Ave/Archer Ave
+030210539,tif,TIF City of Chicago-Clark/Montrose,TIF City of Chicago-Clark/Montrose
+030210540,tif,TIF City of Chicago-Clark/Ridge,TIF City of Chicago-Clark/Ridge
+030210541,tif,TIF City of Chicago-Devon/Western Ave,TIF City of Chicago-Devon/Western Ave
+030210542,tif,TIF City of Chicago-Division/Hooker,TIF City of Chicago-Division/Hooker
+030210543,tif,TIF City of Chicago-Division/Homan,TIF City of Chicago-Division/Homan
+030210544,tif,TIF City of Chicago-Division/North Branch,TIF City of Chicago-Division/North Branch
+030210545,tif,TIF City of Chicago-Eastman/North Branch,TIF City of Chicago-Eastman/North Branch
+030210546,tif,TIF City of Chicago-Edgewater,TIF City of Chicago-Edgewater
+030210547,tif,TIF City of Chicago-Englewood Mall,TIF City of Chicago-Englewood Mall
+030210548,tif,TIF City of Chicago-Englewood Neighborho,TIF City of Chicago-Englewood Neighborho
+030210549,tif,TIF City of Chicago-Fullerton/Milwaukee,TIF City of Chicago-Fullerton/Milwaukee
+030210550,tif,TIF City of Chicago-Fullerton/Normandy,TIF City of Chicago-Fullerton/Normandy
+030210551,tif,TIF City of Chicago-Galewood/Armitage,TIF City of Chicago-Galewood/Armitage
+030210552,tif,TIF City of Chicago-Goose Island,TIF City of Chicago-Goose Island
+030210553,tif,TIF City of Chicago-Greater SW West,TIF City of Chicago-Greater SW West
+030210554,tif,TIF City of Chicago-Homan Ave/Arthington,TIF City of Chicago-Homan Ave/Arthington
+030210555,tif,TIF City of Chicago-Homan/Grand Truck,TIF City of Chicago-Homan/Grand Truck
+030210556,tif,TIF City of Chicago-Howard St/Paulina Ave,TIF City of Chicago-Howard St/Paulina Ave
+030210557,tif,TIF City of Chicago-Humboldt Park Commer,TIF City of Chicago-Humboldt Park Commer
+030210558,tif,TIF City of Chicago-Irving Park/Cicero,TIF City of Chicago-Irving Park/Cicero
+030210559,tif,TIF City of Chicago-Jefferson Park,TIF City of Chicago-Jefferson Park
+030210560,tif,TIF City of Chicago-Jefferson/Roosevelt,TIF City of Chicago-Jefferson/Roosevelt
+030210561,tif,TIF City of Chicago-Kinzie Conservation,TIF City of Chicago-Kinzie Conservation
+030210562,tif,TIF City of Chicago-Lake Calumet,TIF City of Chicago-Lake Calumet
+030210563,tif,TIF City of Chicago-Lawrence/Broadway,TIF City of Chicago-Lawrence/Broadway
+030210564,tif,TIF City of Chicago-Lawrence/Kedzie,TIF City of Chicago-Lawrence/Kedzie
+030210565,tif,TIF City of Chicago-Lincoln Ave,TIF City of Chicago-Lincoln Ave
+030210566,tif,TIF City of Chicago-Lincoln/Belmont/Ashland,TIF City of Chicago-Lincoln/Belmont/Ashland
+030210567,tif,TIF City of Chicago-Madison/Austin,TIF City of Chicago-Madison/Austin
+030210568,tif,TIF City of Chicago-Michigan Ave/Cermak,TIF City of Chicago-Michigan Ave/Cermak
+030210569,tif,TIF City of Chicago-Midway Ind Corridor,TIF City of Chicago-Midway Ind Corridor
+030210570,tif,TIF City of Chicago-Midwest,TIF City of Chicago-Midwest
+030210571,tif,TIF City of Chicago-Montclare,TIF City of Chicago-Montclare
+030210572,tif,TIF City of Chicago-Near North,TIF City of Chicago-Near North
+030210573,tif,TIF City of Chicago-Near South,TIF City of Chicago-Near South
+030210574,tif,TIF City of Chicago-Near West,TIF City of Chicago-Near West
+030210575,tif,TIF City of Chicago-North Ave/Cicero Ave,TIF City of Chicago-North Ave/Cicero Ave
+030210576,tif,TIF City of Chicago-North Branch/North,TIF City of Chicago-North Branch/North
+030210577,tif,TIF City of Chicago-North Branch/South,TIF City of Chicago-North Branch/South
+030210578,tif,TIF City of Chicago-NW Industrial Corrid,TIF City of Chicago-NW Industrial Corrid
+030210579,tif,TIF City of Chicago-Ohio/Wabash,TIF City of Chicago-Ohio/Wabash
+030210580,tif,TIF City of Chicago-Peterson/Cicero,TIF City of Chicago-Peterson/Cicero
+030210581,tif,TIF City of Chicago-Peterson/Pulaski,TIF City of Chicago-Peterson/Pulaski
+030210582,tif,TIF City of Chicago-Pilsen Area,TIF City of Chicago-Pilsen Area
+030210583,tif,TIF City of Chicago-Portage Park,TIF City of Chicago-Portage Park
+030210584,tif,TIF City of Chicago-Pulaski Corridor,TIF City of Chicago-Pulaski Corridor
+030210585,tif,TIF City of Chicago-Read Dunning,TIF City of Chicago-Read Dunning
+030210586,tif,TIF City of Chicago-River South,TIF City of Chicago-River South
+030210587,tif,TIF City of Chicago-River West,TIF City of Chicago-River West
+030210588,tif,TIF City of Chicago-Roosevelt Rd/Canal S,TIF City of Chicago-Roosevelt Rd/Canal S
+030210589,tif,TIF City of Chicago-Roosevelt Rd/Cicero,TIF City of Chicago-Roosevelt Rd/Cicero
+030210590,tif,TIF City of Chicago-Roosevelt Rd/Homan Ave,TIF City of Chicago-Roosevelt Rd/Homan Ave
+030210591,tif,TIF City of Chicago-Roosevelt Rd/Racine,TIF City of Chicago-Roosevelt Rd/Racine
+030210592,tif,TIF City of Chicago-Roosevelt Rd/Union,TIF City of Chicago-Roosevelt Rd/Union
+030210593,tif,TIF City of Chicago-Ryan Garfield Community,TIF City of Chicago-Ryan Garfield Community
+030210594,tif,TIF City of Chicago-Sanitary Drain&Ship Canl,TIF City of Chicago-Sanitary Drain&Ship Canl
+030210595,tif,TIF City of Chicago-Sanitary Drain&Ship,TIF City of Chicago-Sanitary Drain&Ship
+030210596,tif,TIF City of Chicago-South Chicago,TIF City of Chicago-South Chicago
+030210597,tif,TIF City of Chicago-South Works,TIF City of Chicago-South Works
+030210598,tif,TIF City of Chicago-Stockyards Annex,TIF City of Chicago-Stockyards Annex
+030210599,tif,TIF City of Chicago-Stockyards Indust/Comm,TIF City of Chicago-Stockyards Indust/Comm
+030210600,tif,TIF City of Chicago-Stockyards/Se Quad I,TIF City of Chicago-Stockyards/Se Quad I
+030210601,tif,TIF City of Chicago-Stony Island/Burnsid,TIF City of Chicago-Stony Island/Burnsid
+030210602,tif,TIF City of Chicago-SW Indust Corridor E,TIF City of Chicago-SW Indust Corridor E
+030210603,tif,TIF City of Chicago-West Grand,TIF City of Chicago-West Grand
+030210604,tif,TIF City of Chicago-West Irving Park,TIF City of Chicago-West Irving Park
+030210605,tif,TIF City of Chicago-West Pullman Ind Park,TIF City of Chicago-West Pullman Ind Park
+030210606,tif,TIF City of Chicago-West Ridge/Peterson Ave,TIF City of Chicago-West Ridge/Peterson Ave
+030210607,tif,TIF City of Chicago-Western Ave South,TIF City of Chicago-Western Ave South
+030210608,tif,TIF City of Chicago-Western Ave/North Ave,TIF City of Chicago-Western Ave/North Ave
+030210609,tif,TIF City of Chicago-Western Ave/Ogden Av,TIF City of Chicago-Western Ave/Ogden Av
+030210610,tif,TIF City of Chicago-Wilson Yard,TIF City of Chicago-Wilson Yard
+030210611,tif,TIF City of Chicago-Woodlawn,TIF City of Chicago-Woodlawn
+030210612,tif,TIF City of Chicago-Roseland/Michigan,TIF City of Chicago-Roseland/Michigan
+030210613,tif,TIF City of Chicago-Avalon Pk/South Shor,TIF City of Chicago-Avalon Pk/South Shor
+030210614,tif,TIF City of Chicago-Drexel Blvd,TIF City of Chicago-Drexel Blvd
+030210615,tif,TIF City of Chicago-Lakefront,TIF City of Chicago-Lakefront
+030210616,tif,TIF City of Chicago-Madden/Wells,TIF City of Chicago-Madden/Wells
+030210617,tif,TIF City of Chicago-47th St/King Dr,TIF City of Chicago-47th St/King Dr
+030210618,tif,TIF City of Chicago-Commercial Ave,TIF City of Chicago-Commercial Ave
+030210619,tif,TIF City of Chicago-Lawrence/Pulaski,TIF City of Chicago-Lawrence/Pulaski
+030210620,tif,TIF City of Chicago-119th St/Halsted St,TIF City of Chicago-119th St/Halsted St
+030210621,tif,TIF City of Chicago-45th St/Western Ind Park,TIF City of Chicago-45th St/Western Ind Park
+030210622,tif,TIF City of Chicago-105th St/Vincennes A,TIF City of Chicago-105th St/Vincennes A
+030210623,tif,TIF City of Chicago-67th St/Cicero Ave,TIF City of Chicago-67th St/Cicero Ave
+030210624,tif,TIF City of Chicago-47th St/Ashland Ave,TIF City of Chicago-47th St/Ashland Ave
+030210625,tif,TIF City of Chicago-119th St/I-57,TIF City of Chicago-119th St/I-57
+030210626,tif,TIF City of Chicago-47th St/Halsted St,TIF City of Chicago-47th St/Halsted St
+030210627,tif,TIF City of Chicago-79th St/SW Hwy,TIF City of Chicago-79th St/SW Hwy
+030210628,tif,TIF City of Chicago-Clark/Ridge,TIF City of Chicago-Clark/Ridge
+030210629,tif,TIF City of Chicago-Clark/Montrose,TIF City of Chicago-Clark/Montrose
+030210630,tif,TIF City of Chicago-Chicago/Central Park,TIF City of Chicago-Chicago/Central Park
+030210631,tif,TIF City of Chicago-35th St/State St,TIF City of Chicago-35th St/State St
+030210632,tif,TIF City of Chicago-Edgewater/Ashland,TIF City of Chicago-Edgewater/Ashland
+030210633,tif,TIF City of Chicago-87th St/Cottage Grov,TIF City of Chicago-87th St/Cottage Grov
+030210634,tif,TIF City of Chicago-Diversey/Narraganset,TIF City of Chicago-Diversey/Narraganset
+030210635,tif,TIF City of Chicago-83rd St/Stewart Ave,TIF City of Chicago-83rd St/Stewart Ave
+030210636,tif,TIF City of Chicago-47th St/State St,TIF City of Chicago-47th St/State St
+030210637,tif,TIF City of Chicago-Lakeside/Clarendon,TIF City of Chicago-Lakeside/Clarendon
+030210638,tif,TIF City of Chicago-Devon/Sheridan,TIF City of Chicago-Devon/Sheridan
+030210639,tif,TIF City of Chicago-69th St/Ashland Ave,TIF City of Chicago-69th St/Ashland Ave
+030210640,tif,TIF City of Chicago-Ravenswood Corridor,TIF City of Chicago-Ravenswood Corridor
+030210641,tif,TIF City of Chicago-Lasalle Central,TIF City of Chicago-Lasalle Central
+030210642,tif,TIF City of Chicago-Harrison/Central,TIF City of Chicago-Harrison/Central
+030210643,tif,TIF City of Chicago-73rd St/University A,TIF City of Chicago-73rd St/University A
+030210644,tif,TIF City of Chicago-26th St/King Dr,TIF City of Chicago-26th St/King Dr
+030210645,tif,TIF City of Chicago-Western/Rock Island,TIF City of Chicago-Western/Rock Island
+030210647,tif,TIF City of Chicago-Touhy/Western,TIF City of Chicago-Touhy/Western
+030210648,tif,TIF City of Chicago-79th St/Cicero Ave,TIF City of Chicago-79th St/Cicero Ave
+030210649,tif,TIF City of Chicago-Armitage/Pulaski,TIF City of Chicago-Armitage/Pulaski
+030210650,tif,TIF City of Chicago-79th St/Vincennes Av,TIF City of Chicago-79th St/Vincennes Av
+030210651,tif,TIF City of Chicago-Austin Commercial,TIF City of Chicago-Austin Commercial
+030210652,tif,TIF City of Chicago-Stevenson/Brighton,TIF City of Chicago-Stevenson/Brighton
+030210653,tif,TIF City of Chicago-Little Village Ind,TIF City of Chicago-Little Village Ind
+030210654,tif,TIF City of Chicago-Elston/Armstrong,TIF City of Chicago-Elston/Armstrong
+030210655,tif,TIF City of Chicago-Addison South,TIF City of Chicago-Addison South
+030210656,tif,TIF City of Chicago-Harlem Industrial Park,TIF City of Chicago-Harlem Industrial Park
+030210657,tif,TIF City of Chicago-Pratt/Ridge Ind Park,TIF City of Chicago-Pratt/Ridge Ind Park
+030210658,tif,TIF City of Chicago-Pershing/King,TIF City of Chicago-Pershing/King
+030210659,tif,TIF City of Chicago-Hollywood/Sheridan,TIF City of Chicago-Hollywood/Sheridan
+030210660,tif,TIF City of Chicago-Kennedy Expy/Kimball,TIF City of Chicago-Kennedy Expy/Kimball
+030210661,tif,TIF City of Chicago-134th St/Avenue K,TIF City of Chicago-134th St/Avenue K
+030210662,tif,TIF City of Chicago-Weed St/Fremont St,TIF City of Chicago-Weed St/Fremont St
+030210663,tif,TIF City of Chicago-Ogden Ave/Pulaski Av,TIF City of Chicago-Ogden Ave/Pulaski Av
+030210664,tif,TIF City of Chicago-Kostner Ave,TIF City of Chicago-Kostner Ave
+030210665,tif,TIF City of Chicago-North Pullman,TIF City of Chicago-North Pullman
+030210666,tif,TIF City of Chicago-Little Village East,TIF City of Chicago-Little Village East
+030210667,tif,TIF City of Chicago-Avondale,TIF City of Chicago-Avondale
+030210668,tif,TIF City of Chicago- Irving Park / Elston,TIF City of Chicago- Irving Park / Elston
+030210669,tif,TIF City of Chicago-Archer/Western,TIF City of Chicago-Archer/Western
+030210670,tif,TIF City of Chicago-Calumet River,TIF City of Chicago-Calumet River
+030210671,tif,TIF City of Chicago-Montrose/Clarendon,TIF City of Chicago-Montrose/Clarendon
+030210672,tif,TIF City of Chicago-Lakeside Dev Phase 1,TIF City of Chicago-Lakeside Dev Phase 1
+030210673,tif,TIF City of Chicago-Ewing Ave,TIF City of Chicago-Ewing Ave
+030210674,tif,TIF City of Chicago-63rd St/Ashland Ave,TIF City of Chicago-63rd St/Ashland Ave
+030210675,tif,TIF City of Chicago-Randolph/Wells,TIF City of Chicago-Randolph/Wells
+030210676,tif,TIF City of Chicago-West Woodlawn,TIF City of Chicago-West Woodlawn
+030210677,tif,TIF City of Chicago-67th St/Wentworth Av,TIF City of Chicago-67th St/Wentworth Av
+030210678,tif,TIF City of Chicago-51st/Lake Park,TIF City of Chicago-51st/Lake Park
+030210679,tif,TIF City of Chicago-Washington Park,TIF City of Chicago-Washington Park
+030210680,tif,TIF City of Chicago-California/Foster,TIF City of Chicago-California/Foster
+030210681,tif,TIF City of Chicago-107th/Halsted,TIF City of Chicago-107th/Halsted
+030210682,tif,TIF City of Chicago-Diversey/Chicago Riv,TIF City of Chicago-Diversey/Chicago Riv
+030210683,tif,TIF City of Chicago-Foster/Edens,TIF City of Chicago-Foster/Edens
+030210684,tif,TIF City of Chicago-116th/Avenue O,TIF City of Chicago-116th/Avenue O
+030210685,tif,TIF City of Chicago-Cortland/Chicago Riv,TIF City of Chicago-Cortland/Chicago Riv
+030210686,tif,TIF City of Chicago-Roosevelt/Clark,TIF City of Chicago-Roosevelt/Clark
+030210687,tif,TIF City of Chicago-Cicero/Stevenson,TIF City of Chicago-Cicero/Stevenson
+030210900,tif,TIF Transit City of Chicago-RPM1,TIF Transit City of Chicago-RPM1
+030210901,tif,TIF Transit City of Chicago-RLE,TIF Transit City of Chicago-RLE
+030220500,tif,TIF City of Chicago Heights-Cub Foods,TIF City of Chicago Heights-Cub Foods
+030220501,tif,TIF-City of Chicago Heights-2,TIF-City of Chicago Heights-2
+030220502,tif,TIF-City of Chicago Heights-3,TIF-City of Chicago Heights-3
+030220503,tif,TIF City of Chicago Heights-4,TIF City of Chicago Heights-4
+030220504,tif,TIF City of Chicago Heights-Bloom Twp Pl,TIF City of Chicago Heights-Bloom Twp Pl
+030220507,tif,TIF City of Chicago Heights-8,TIF City of Chicago Heights-8
+030220508,tif,TIF City of Chicago Heights-300 State St,TIF City of Chicago Heights-300 State St
+030220509,tif,TIF City of Chicago Heights-Downtown,TIF City of Chicago Heights-Downtown
+030220510,tif,TIF City of Chicago Heights-East Industr,TIF City of Chicago Heights-East Industr
+030220511,tif,TIF City of Chicago Heights-East Lincoln,TIF City of Chicago Heights-East Lincoln
+030230500,tif,TIF Village of Chicago Ridge-Tri State Southwest,TIF Village of Chicago Ridge-Tri State Southwest
+030230501,tif,TIF-Chicago Ridge-99th/Ridgeland,TIF-Chicago Ridge-99th/Ridgeland
+030230502,tif,TIF Village of Chicago Ridge-3,TIF Village of Chicago Ridge-3
+030230503,tif,TIF Village of Chicago Ridge-103rd/Harlem,TIF Village of Chicago Ridge-103rd/Harlem
+030230504,tif,TIF Village of Chicago Ridge-Town Center,TIF Village of Chicago Ridge-Town Center
+030230505,tif,TIF Village of Chicago Ridge-Sears 95th St,TIF Village of Chicago Ridge-Sears 95th St
+030240500,tif,TIF City of Country Club Hills,TIF City of Country Club Hills
+030240501,tif,TIF City of Country Club Hills-175th/Cic,TIF City of Country Club Hills-175th/Cic
+030240502,tif,TIF City of Country Club Hills-I-57/183R,TIF City of Country Club Hills-I-57/183R
+030250500,tif,TIF City of Countryside-Commercial,TIF City of Countryside-Commercial
+030250501,tif,TIF City of Countryside-55th St Commerci,TIF City of Countryside-55th St Commerci
+030260500,tif,TIF-Village of Crestwood,TIF-Village of Crestwood
+030260501,tif,TIF Village of Crestwood-135th St/Cicero Ave,TIF Village of Crestwood-135th St/Cicero Ave
+030260502,tif,TIF Village of Crestwood-Route 83,TIF Village of Crestwood-Route 83
+030280500,tif,TIF-Village of Deerfield,TIF-Village of Deerfield
+030280501,tif,TIF Village of Deerfield-Lake Cook Road,TIF Village of Deerfield-Lake Cook Road
+030290500,tif,TIF City of Des Plaines-Downtown,TIF City of Des Plaines-Downtown
+030290501,tif,TIF City of Des Plaines-Mannheim/Higgins,TIF City of Des Plaines-Mannheim/Higgins
+030290502,tif,TIF City of Des Plaines-3,TIF City of Des Plaines-3
+030290503,tif,TIF-Des Plaines-Wille/Mount Prosp Rd,TIF-Des Plaines-Wille/Mount Prosp Rd
+030290504,tif,TIF City of Des Plaines-5,TIF City of Des Plaines-5
+030290505,tif,TIF City of Des Plaines-Five Corners,TIF City of Des Plaines-Five Corners
+030290506,tif,TIF City of Des Plaines-Higgins/Pratt,TIF City of Des Plaines-Higgins/Pratt
+030290507,tif,TIF City of Des Plaines-Oakton St,TIF City of Des Plaines-Oakton St
+030300500,tif,TIF Village of Dixmoor,TIF Village of Dixmoor
+030300501,tif,TIF Village of Dixmoor-2,TIF Village of Dixmoor-2
+030300502,tif,TIF Village of Dixmoor-144th St/Wood Ave,TIF Village of Dixmoor-144th St/Wood Ave
+030310500,tif,TIF Village of Dolton-Interstate 94/Sibley Blvd,TIF Village of Dolton-Interstate 94/Sibley Blvd
+030310501,tif,TIF Village of Dolton-2,TIF Village of Dolton-2
+030310502,tif,TIF Village of Dolton-3,TIF Village of Dolton-3
+030310503,tif,TIF Village of Dolton-West Sibley,TIF Village of Dolton-West Sibley
+030320500,tif,TIF Village of East Dundee,TIF Village of East Dundee
+030330500,tif,TIF Village of East Hazel Crest-Tollway,TIF Village of East Hazel Crest-Tollway
+030330501,tif,TIF Village of East Hazel Crest-Halsted St,TIF Village of East Hazel Crest-Halsted St
+030340500,tif,TIF City of Elgin-Bluff City Quarry,TIF City of Elgin-Bluff City Quarry
+030350500,tif,TIF Village of Elk Grove Village-Grove Mall,TIF Village of Elk Grove Village-Grove Mall
+030350501,tif,TIF Village of Elk Grove Village-Busse/Elmhu,TIF Village of Elk Grove Village-Busse/Elmhu
+030350502,tif,TIF Village of Elk Grove Village-Higgins Rd,TIF Village of Elk Grove Village-Higgins Rd
+030350503,tif,TIF Village of Elk Grove Village-Oakton/Higg,TIF Village of Elk Grove Village-Oakton/Higg
+030350504,tif,TIF Village of Elk Grove Village-Midway Court,TIF Village of Elk Grove Village-Midway Court
+030350505,tif,TIF Village of Elk Grove Vil-Arlington-Higgi,TIF Village of Elk Grove Vil-Arlington-Higgi
+030360501,tif,TIF Village of Elk Grove Village-Devon/Rohlw,TIF Village of Elk Grove Village-Devon/Rohlw
+030370500,tif,TIF Village of Elmwood Park-Grand Ave/Harlem Ave,TIF Village of Elmwood Park-Grand Ave/Harlem Ave
+030370501,tif,TIF Village of Elmwood Park-Grand Ave Corrid,TIF Village of Elmwood Park-Grand Ave Corrid
+030370502,tif,TIF Village of Elmwood Park-North/Harlem,TIF Village of Elmwood Park-North/Harlem
+030370503,tif,TIF Village of Elmwood Park-Grand Ave Corr I,TIF Village of Elmwood Park-Grand Ave Corr I
+030370504,tif,TIF Village of Elmwood Park-North Harlem Ave,TIF Village of Elmwood Park-North Harlem Ave
+030370505,tif,TIF Village of Elmwood Park-West Belmont,TIF Village of Elmwood Park-West Belmont
+030380500,tif,TIF City of Evanston-Downtown 2,TIF City of Evanston-Downtown 2
+030380501,tif,TIF City of Evanston-Howard/Hartley,TIF City of Evanston-Howard/Hartley
+030380502,tif,TIF City of Evanston-Southwest,TIF City of Evanston-Southwest
+030380503,tif,TIF City of Evanston-Washington National,TIF City of Evanston-Washington National
+030380504,tif,TIF City of Evanston-Area 5,TIF City of Evanston-Area 5
+030380505,tif,TIF City of Evanston-Area 6,TIF City of Evanston-Area 6
+030380506,tif,TIF City of Evanston-Dempster/Dodge,TIF City of Evanston-Dempster/Dodge
+030380507,tif,TIF City of Evanston-Chicago/Main,TIF City of Evanston-Chicago/Main
+030380508,tif,TIF City of Evanston-Area 9 Five Fifths,TIF City of Evanston-Area 9 Five Fifths
+030390500,tif,TIF-Evergreen Park-9400 Western Ave,TIF-Evergreen Park-9400 Western Ave
+030390502,tif,TIF Village of Evergreen Park-95th St,TIF Village of Evergreen Park-95th St
+030390503,tif,TIF Village of Evergreen Park-Triangle,TIF Village of Evergreen Park-Triangle
+030400500,tif,TIF Village of Flossmoor-1,TIF Village of Flossmoor-1
+030400501,tif,TIF Village of Flossmoor-Downtown,TIF Village of Flossmoor-Downtown
+030410500,tif,TIF Village of Ford Heights-Cottage Grove/Rt,TIF Village of Ford Heights-Cottage Grove/Rt
+030410501,tif,TIF Village of Ford Heights-Rte 394/Lincoln,TIF Village of Ford Heights-Rte 394/Lincoln
+030420500,tif,TIF Village of Forest Park-Mall Area,TIF Village of Forest Park-Mall Area
+030420501,tif,TIF Village of Forest Park-Brwn St Stat/Harlem,TIF Village of Forest Park-Brwn St Stat/Harlem
+030420502,tif,TIF Village of Forest Park-Harlem/Harrison,TIF Village of Forest Park-Harlem/Harrison
+030420503,tif,TIF Village of Forest Park-Roosevelt/Hannah,TIF Village of Forest Park-Roosevelt/Hannah
+030420504,tif,TIF Village of Forest Park-Roosevelt Rd Corr,TIF Village of Forest Park-Roosevelt Rd Corr
+030420505,tif,TIF Village of Forest Park-Circle Harlem,TIF Village of Forest Park-Circle Harlem
+030450500,tif,TIF Village of Franklin Park-West Mannheim Resd,TIF Village of Franklin Park-West Mannheim Resd
+030450501,tif,TIF-Franklin Park-Mannhm/Waveland,TIF-Franklin Park-Mannhm/Waveland
+030450502,tif,TIF Village of Franklin Park-Mannheim/Grand,TIF Village of Franklin Park-Mannheim/Grand
+030450503,tif,TIF-Franklin Park-4 South Industrial,TIF-Franklin Park-4 South Industrial
+030450504,tif,TIF Village of Franklin Park-5,TIF Village of Franklin Park-5
+030450505,tif,TIF Village of Franklin Park-Dtwn Franklin A,TIF Village of Franklin Park-Dtwn Franklin A
+030450506,tif,TIF Village of Franklin Park-O'Hare East,TIF Village of Franklin Park-O'Hare East
+030450507,tif,TIF Village of Franklin Park-Belmont/River R,TIF Village of Franklin Park-Belmont/River R
+030450508,tif,TIF Village of Franklin Park-Resurrection,TIF Village of Franklin Park-Resurrection
+030450509,tif,TIF Village of Franklin Park-Milwaukee A2-1,TIF Village of Franklin Park-Milwaukee A2-1
+030450510,tif,TIF Village of Franklin Park-Dhl Seymour,TIF Village of Franklin Park-Dhl Seymour
+030450511,tif,TIF Village of Franklin Park-Centrella/Seymo,TIF Village of Franklin Park-Centrella/Seymo
+030450512,tif,TIF Village of Franklin Park-Seymour/Wavelan,TIF Village of Franklin Park-Seymour/Wavelan
+030470500,tif,TIF Village of Glenview-Naval Air Station,TIF Village of Glenview-Naval Air Station
+030470501,tif,TIF Village of Glenview-Waukegan Rd/Golf Rd,TIF Village of Glenview-Waukegan Rd/Golf Rd
+030480500,tif,TIF Village of Glenwood-Industrial Park,TIF Village of Glenwood-Industrial Park
+030480501,tif,TIF Village of Glenwood-Glenwood Dyer Road,TIF Village of Glenwood-Glenwood Dyer Road
+030480502,tif,TIF Village of Glenwood-Main St,TIF Village of Glenwood-Main St
+030480503,tif,TIF Village of Glenwood-Halsted/Holbrook,TIF Village of Glenwood-Halsted/Holbrook
+030480504,tif,TIF Village of Glenwood-Glenwoodie,TIF Village of Glenwood-Glenwoodie
+030480505,tif,TIF Village of Glenwood-Industrial North,TIF Village of Glenwood-Industrial North
+030480506,tif,TIF Village of Glenwood-Town Center,TIF Village of Glenwood-Town Center
+030480507,tif,TIF Village of Glenwood-Halsted St,TIF Village of Glenwood-Halsted St
+030480508,tif,TIF Village of Glenwood-State Street,TIF Village of Glenwood-State Street
+030480509,tif,TIF Village of Glenwood-North Halsted St,TIF Village of Glenwood-North Halsted St
+030480510,tif,TIF Village of Glenwood-South Halsted St,TIF Village of Glenwood-South Halsted St
+030480511,tif,TIF Village of Glenwood-I-394,TIF Village of Glenwood-I-394
+030500500,tif,TIF Village of Hanover Park-Barrington/Irving Pk,TIF Village of Hanover Park-Barrington/Irving Pk
+030500501,tif,TIF-Hanover Park-Park & Shop,TIF-Hanover Park-Park & Shop
+030500502,tif,TIF Village of Hanover Park-Village Center 3,TIF Village of Hanover Park-Village Center 3
+030500503,tif,TIF Village of Hanover Park-4,TIF Village of Hanover Park-4
+030500504,tif,TIF Village of Hanover Park-5,TIF Village of Hanover Park-5
+030510500,tif,TIF City of Harvey-1,TIF City of Harvey-1
+030510501,tif,TIF City of Harvey-Center St,TIF City of Harvey-Center St
+030510502,tif,TIF City of Harvey-Cresco Business Park,TIF City of Harvey-Cresco Business Park
+030510503,tif,TIF City of Harvey-Rpm Business Park,TIF City of Harvey-Rpm Business Park
+030510504,tif,TIF City of Harvey-Sibley Blvd/Dixie Hwy,TIF City of Harvey-Sibley Blvd/Dixie Hwy
+030510505,tif,TIF City of Harvey-Dixie Hwy Corridor,TIF City of Harvey-Dixie Hwy Corridor
+030510506,tif,TIF City of Harvey-Arco/147th St,TIF City of Harvey-Arco/147th St
+030510507,tif,TIF City of Harvey-Transit Oriented Dist,TIF City of Harvey-Transit Oriented Dist
+030530500,tif,TIF Village of Hazel Crest,TIF Village of Hazel Crest
+030530501,tif,TIF Village of Hazel Crest-2,TIF Village of Hazel Crest-2
+030530502,tif,TIF Village of Hazel Crest-183rd St/Kedzie Av,TIF Village of Hazel Crest-183rd St/Kedzie Av
+030530503,tif,TIF Village of Hazel Crest-Hazel Crest Proper,TIF Village of Hazel Crest-Hazel Crest Proper
+030530504,tif,TIF Village of Hazel Crest-167th St Corridor,TIF Village of Hazel Crest-167th St Corridor
+030540500,tif,TIF City of Hickory Hills-95th St,TIF City of Hickory Hills-95th St
+030540501,tif,TIF City of Hickory Hills-Sabre Woods,TIF City of Hickory Hills-Sabre Woods
+030550500,tif,TIF Village of Hillside,TIF Village of Hillside
+030550501,tif,TIF Village of Hillside-Hillside Mall,TIF Village of Hillside-Hillside Mall
+030550502,tif,TIF Village of Hillside-Mannheim Rd,TIF Village of Hillside-Mannheim Rd
+030550503,tif,TIF Village of Hillside-Roosevelt Road,TIF Village of Hillside-Roosevelt Road
+030550504,tif,TIF Village of Hillside-North Mannheim Rd,TIF Village of Hillside-North Mannheim Rd
+030570500,tif,TIF Village of Hodgkins,TIF Village of Hodgkins
+030570501,tif,TIF Village of Hodgkins-67th St/La Grange Rd,TIF Village of Hodgkins-67th St/La Grange Rd
+030570502,tif,TIF Village of Hodgkins-East Ave,TIF Village of Hodgkins-East Ave
+030570503,tif,"TIF Village of Hodgkins-East Ave #4","TIF Village of Hodgkins-East Ave #4"
+030580500,tif,TIF Village of Hoffman Estates-Sears,TIF Village of Hoffman Estates-Sears
+030580501,tif,TIF Village of Hoffman Estates-Barr/Higgins,TIF Village of Hoffman Estates-Barr/Higgins
+030580502,tif,TIF Village of Hoffman Est-Golf/Higgins/Rose,TIF Village of Hoffman Est-Golf/Higgins/Rose
+030580503,tif,TIF Village of Hoffman Estates-Higgins/Hasse,TIF Village of Hoffman Estates-Higgins/Hasse
+030580504,tif,TIF Village of Hoffman Estates-Lakewood Cent,TIF Village of Hoffman Estates-Lakewood Cent
+030580505,tif,TIF Village of Hoffman Estates-Higgins/Old S,TIF Village of Hoffman Estates-Higgins/Old S
+030580506,tif,TIF Village of Hoffman Est-Stonington-Pembro,TIF Village of Hoffman Est-Stonington-Pembro
+030600500,tif,TIF Village of Homewood-1,TIF Village of Homewood-1
+030600501,tif,TIF Village of Homewood-Washington Park,TIF Village of Homewood-Washington Park
+030600502,tif,TIF Village of Homewood-187th St/Dixie Hwy,TIF Village of Homewood-187th St/Dixie Hwy
+030600503,tif,TIF Village of Homewood-Southwest,TIF Village of Homewood-Southwest
+030600504,tif,TIF Village of Homewood-175th St,TIF Village of Homewood-175th St
+030600505,tif,TIF Village of Homewood-East Cbd,TIF Village of Homewood-East Cbd
+030600506,tif,TIF Village of Homewood-Northeast,TIF Village of Homewood-Northeast
+030600507,tif,TIF Village of Homewood-Downtown Tod,TIF Village of Homewood-Downtown Tod
+030600508,tif,TIF Village of Homewood-Dixie Hwy/Miller Ct,TIF Village of Homewood-Dixie Hwy/Miller Ct
+030600509,tif,TIF Village of Homewood-Kedzie Gateway,TIF Village of Homewood-Kedzie Gateway
+030600510,tif,TIF Village of Homewood-183rd West,TIF Village of Homewood-183rd West
+030600511,tif,TIF Village of Homewood-North Halsted,TIF Village of Homewood-North Halsted
+030640500,tif,TIF Village of Justice,TIF Village of Justice
+030640501,tif,TIF Village of Justice-2,TIF Village of Justice-2
+030640502,tif,"TIF Village of Justice #3","TIF Village of Justice #3"
+030640503,tif,TIF Village of Justice-4,TIF Village of Justice-4
+030640504,tif,TIF Village of Justice-5,TIF Village of Justice-5
+030650500,tif,TIF Village of Kenilworth-Green Bay Road,TIF Village of Kenilworth-Green Bay Road
+030660500,tif,TIF Village of La Grange-Downtown,TIF Village of La Grange-Downtown
+030670500,tif,TIF Village of La Grange Park-Village Market,TIF Village of La Grange Park-Village Market
+030670501,tif,TIF Village of La Grange Park-31st St/Barnsd,TIF Village of La Grange Park-31st St/Barnsd
+030680500,tif,TIF Village of Lansing,TIF Village of Lansing
+030680501,tif,TIF Village of Lansing-The Landings,TIF Village of Lansing-The Landings
+030680502,tif,TIF Village of Lansing-West Lansing,TIF Village of Lansing-West Lansing
+030680503,tif,TIF Village of Lansing-Bernice Rd,TIF Village of Lansing-Bernice Rd
+030680504,tif,TIF Village of Lansing-Torrance Ave Corridor,TIF Village of Lansing-Torrance Ave Corridor
+030680505,tif,TIF Village of Lansing-Torrence/172nd St,TIF Village of Lansing-Torrence/172nd St
+030680506,tif,TIF Village of Lansing-Chicago Ave,TIF Village of Lansing-Chicago Ave
+030680507,tif,TIF Village of Lansing-South Burnham Ave,TIF Village of Lansing-South Burnham Ave
+030680508,tif,TIF Village of Lansing-North Torrence Ave,TIF Village of Lansing-North Torrence Ave
+030690500,tif,TIF Village of Lemont-Downtown,TIF Village of Lemont-Downtown
+030690501,tif,TIF Village of Lemont-Downtown Canal 1,TIF Village of Lemont-Downtown Canal 1
+030690502,tif,TIF Village of Lemont-Gateway,TIF Village of Lemont-Gateway
+030690503,tif,TIF Village of Lemont-Main St/Archer Ave,TIF Village of Lemont-Main St/Archer Ave
+030690504,tif,TIF Village of Lemont-Transit Tod,TIF Village of Lemont-Transit Tod
+030690505,tif,TIF Village of Lemont-I&M,TIF Village of Lemont-I&M
+030700500,tif,TIF Village of Lincolnwood-Northeast Industrial,TIF Village of Lincolnwood-Northeast Industrial
+030700501,tif,TIF Village of Lincolnwood-Touhy Ave/Lawndal,TIF Village of Lincolnwood-Touhy Ave/Lawndal
+030700502,tif,TIF Village of Lincolnwood-Lincoln Ave/Touhy Ave,TIF Village of Lincolnwood-Lincoln Ave/Touhy Ave
+030700503,tif,TIF Village of Lincolnwood-Devon/Lincoln,TIF Village of Lincolnwood-Devon/Lincoln
+030700504,tif,TIF Village of Lincolnwood-North Lincoln,TIF Village of Lincolnwood-North Lincoln
+030710500,tif,TIF-Village of Lynwood,TIF-Village of Lynwood
+030710501,tif,TIF Village of Lynwood-Glenwood Lansing/Torr,TIF Village of Lynwood-Glenwood Lansing/Torr
+030710502,tif,TIF Village of Lynwood-Vernon Park Village,TIF Village of Lynwood-Vernon Park Village
+030720500,tif,TIF Village of Lyons-1,TIF Village of Lyons-1
+030720501,tif,TIF Village of Lyons-2,TIF Village of Lyons-2
+030720502,tif,TIF Village of Lyons-3,TIF Village of Lyons-3
+030720503,tif,TIF Village of Lyons-Quarry,TIF Village of Lyons-Quarry
+030720504,tif,TIF Village of Lyons-21st Century,TIF Village of Lyons-21st Century
+030730500,tif,TIF City of Markham,TIF City of Markham
+030730501,tif,TIF City of Markham-2,TIF City of Markham-2
+030730502,tif,TIF City of Markham-Jevic Business Park,TIF City of Markham-Jevic Business Park
+030730503,tif,TIF City of Markham-Dixie Highway,TIF City of Markham-Dixie Highway
+030730504,tif,TIF City of Markham-Interstate Crossings,TIF City of Markham-Interstate Crossings
+030730505,tif,TIF City of Markham-159th/Spaulding,TIF City of Markham-159th/Spaulding
+030740500,tif,TIF Village of Matteson-1,TIF Village of Matteson-1
+030740501,tif,TIF Village of Matteson-Commons,TIF Village of Matteson-Commons
+030740502,tif,TIF Village of Matteson-Lincoln Mall,TIF Village of Matteson-Lincoln Mall
+030740503,tif,TIF Village of Matteson-Lincoln Hwy/Cicero,TIF Village of Matteson-Lincoln Hwy/Cicero
+030740504,tif,TIF Village of Matteson-5,TIF Village of Matteson-5
+030740505,tif,TIF Village of Matteson-6 Lincoln/Governors,TIF Village of Matteson-6 Lincoln/Governors
+030740506,tif,TIF Village of Matteson-7 North Cicero,TIF Village of Matteson-7 North Cicero
+030740507,tif,TIF Village of Matteson-8 Harlem & Rte 30,TIF Village of Matteson-8 Harlem & Rte 30
+030740508,tif,TIF Village of Matteson-9 Market Square Cros,TIF Village of Matteson-9 Market Square Cros
+030750500,tif,TIF Village of Maywood-St Charles Rd,TIF Village of Maywood-St Charles Rd
+030750501,tif,TIF Village of Maywood-Madison St/Fifth Ave,TIF Village of Maywood-Madison St/Fifth Ave
+030750502,tif,TIF Village of Maywood-Roosevelt Rd,TIF Village of Maywood-Roosevelt Rd
+030760500,tif,TIF Village of McCook-First Ave,TIF Village of McCook-First Ave
+030760501,tif,TIF Village of McCook-Joliet Rd,TIF Village of McCook-Joliet Rd
+030760502,tif,TIF Village of McCook-Riverside Ave,TIF Village of McCook-Riverside Ave
+030760503,tif,TIF Village of McCook-55th Street,TIF Village of McCook-55th Street
+030770500,tif,TIF Village of Melrose Park-Mid Metro Ind Ar,TIF Village of Melrose Park-Mid Metro Ind Ar
+030770501,tif,TIF Village of Melrose Park-Joyce Bros Storage,TIF Village of Melrose Park-Joyce Bros Storage
+030770502,tif,TIF Village of Melrose Park-North Ave/25th A,TIF Village of Melrose Park-North Ave/25th A
+030770503,tif,TIF Village of Melrose Park-Business Dev Par,TIF Village of Melrose Park-Business Dev Par
+030770504,tif,TIF-Melrose Park-Mannheim/North Ave,TIF-Melrose Park-Mannheim/North Ave
+030770505,tif,TIF Village of Melrose Park-9th St/North Ave,TIF Village of Melrose Park-9th St/North Ave
+030770506,tif,TIF Village of Melrose Park-Seniors First,TIF Village of Melrose Park-Seniors First
+030770507,tif,TIF Village of Melrose Park-North Ave/25th St,TIF Village of Melrose Park-North Ave/25th St
+030770508,tif,TIF Village of Melrose Park-Mid Metro Ind Area,TIF Village of Melrose Park-Mid Metro Ind Area
+030770509,tif,TIF Village of Melrose Park-Lake St Corridor,TIF Village of Melrose Park-Lake St Corridor
+030770510,tif,TIF Village of Melrose Park-Chicago/Superior,TIF Village of Melrose Park-Chicago/Superior
+030770511,tif,TIF Village of Melrose Park-Ruby Street,TIF Village of Melrose Park-Ruby Street
+030800500,tif,TIF Village of Midlothian-147th/Cicero,TIF Village of Midlothian-147th/Cicero
+030800501,tif,TIF Village of Midlothian-147th/Cicer0-2013,TIF Village of Midlothian-147th/Cicer0-2013
+030800502,tif,TIF Village of Midlothian-Downtown,TIF Village of Midlothian-Downtown
+030810500,tif,TIF Village of Morton Grove,TIF Village of Morton Grove
+030810501,tif,TIF Village of Morton Grove-Ferris/Leigh,TIF Village of Morton Grove-Ferris/Leigh
+030810502,tif,TIF Village of Morton Grove-Dempster/Waukegon,TIF Village of Morton Grove-Dempster/Waukegon
+030810503,tif,TIF Village of Morton Grove-Sawmill Station,TIF Village of Morton Grove-Sawmill Station
+030810504,tif,TIF Village of Morton Grove-Lincoln/Lehigh,TIF Village of Morton Grove-Lincoln/Lehigh
+030820500,tif,TIF Village of Mount Prospect-Downtown 1,TIF Village of Mount Prospect-Downtown 1
+030820501,tif,TIF Village of Mount Prospect-Prospect & Mai,TIF Village of Mount Prospect-Prospect & Mai
+030820502,tif,TIF Village of Mount Prospect-South Mount Prosp,TIF Village of Mount Prospect-South Mount Prosp
+030830500,tif,TIF Village of Niles-Lawrencewood,TIF Village of Niles-Lawrencewood
+030830501,tif,TIF-Niles-Touhy Avenue,TIF-Niles-Touhy Avenue
+030830502,tif,TIF-Village of Niles-3,TIF-Village of Niles-3
+030830503,tif,TIF Village of Niles-4,TIF Village of Niles-4
+030830504,tif,TIF-Village of Niles-5,TIF-Village of Niles-5
+030830505,tif,TIF Village of Niles-6 Gross Point Touhy,TIF Village of Niles-6 Gross Point Touhy
+030830506,tif,TIF Village of Niles-Milwaukee/Harlem,TIF Village of Niles-Milwaukee/Harlem
+030830507,tif,TIF Village of Niles-Oakton/Waukegan,TIF Village of Niles-Oakton/Waukegan
+030830508,tif,TIF Village of Niles-Milwaukee/Oakton,TIF Village of Niles-Milwaukee/Oakton
+030830509,tif,TIF Village of Niles-Milwaukee/Dempster,TIF Village of Niles-Milwaukee/Dempster
+030850500,tif,TIF City of Northlake-North Ave/Railroad Ave,TIF City of Northlake-North Ave/Railroad Ave
+030850501,tif,TIF City of Northlake-46th Ave/North Ave,TIF City of Northlake-46th Ave/North Ave
+030850502,tif,TIF City of Northlake-North Ave/Wolf,TIF City of Northlake-North Ave/Wolf
+030850503,tif,TIF City of Northlake-North Ave/Wolf SW Comm,TIF City of Northlake-North Ave/Wolf SW Comm
+030870500,tif,TIF Village of Northbrook-Dundee Rd/Skokie Blvd,TIF Village of Northbrook-Dundee Rd/Skokie Blvd
+030870501,tif,TIF Village of Northbrook-Northbrook Court,TIF Village of Northbrook-Northbrook Court
+030870502,tif,TIF Village of Northbrook-Northbrook Court I,TIF Village of Northbrook-Northbrook Court I
+030900500,tif,TIF City of Oak Forest,TIF City of Oak Forest
+030900501,tif,TIF City of Oak Forest-2,TIF City of Oak Forest-2
+030900502,tif,TIF City of Oak Forest-3,TIF City of Oak Forest-3
+030900503,tif,TIF City of Oak Forest-4,TIF City of Oak Forest-4
+030900504,tif,TIF City of Oak Forest-Business Park Eas,TIF City of Oak Forest-Business Park Eas
+030900505,tif,TIF City of Oak Forest-Cicero Ave,TIF City of Oak Forest-Cicero Ave
+030900506,tif,TIF City of Oak Forest-7,TIF City of Oak Forest-7
+030900507,tif,TIF City of Oak Forest-8 Cicero/I-57,TIF City of Oak Forest-8 Cicero/I-57
+030910500,tif,TIF-Oak Lawn-Dearborn Hts,TIF-Oak Lawn-Dearborn Hts
+030910501,tif,TIF Village of Oak Lawn-Triangle,TIF Village of Oak Lawn-Triangle
+030910502,tif,TIF Village of Oak Lawn-Cicero Ave,TIF Village of Oak Lawn-Cicero Ave
+030910503,tif,TIF Village of Oak Lawn-Train Station,TIF Village of Oak Lawn-Train Station
+030910504,tif,TIF Village of Oak Lawn-Commuter Parking Lot,TIF Village of Oak Lawn-Commuter Parking Lot
+030910505,tif,TIF-Oak Lawn-87th St,TIF-Oak Lawn-87th St
+030910506,tif,TIF Village of Oak Lawn-111th St/Cicero Ave,TIF Village of Oak Lawn-111th St/Cicero Ave
+030910507,tif,TIF Village of Oak Lawn-Cicero Gateway,TIF Village of Oak Lawn-Cicero Gateway
+030910508,tif,TIF Village of Oak Lawn-Patriot Station,TIF Village of Oak Lawn-Patriot Station
+030920500,tif,TIF Village of Oak Park-Greater Mall Area,TIF Village of Oak Park-Greater Mall Area
+030920501,tif,TIF Village of Oak Park-Harlem Ave/Garfield Ave,TIF Village of Oak Park-Harlem Ave/Garfield Ave
+030920502,tif,TIF Village of Oak Park-Madison St Business Cord,TIF Village of Oak Park-Madison St Business Cord
+030930500,tif,TIF Village of Olympia Fields-Lincoln/Wester,TIF Village of Olympia Fields-Lincoln/Wester
+030930501,tif,TIF Village of Olympia Fields-Lincoln/Wstn2,TIF Village of Olympia Fields-Lincoln/Wstn2
+030930502,tif,TIF Village of Olympia Fields-Gov Hwy/Vollmer,TIF Village of Olympia Fields-Gov Hwy/Vollmer
+030930503,tif,TIF Village of Olympia Fields-Gov Hwy/Voll,TIF Village of Olympia Fields-Gov Hwy/Voll
+030940500,tif,TIF Village of Orland Hills,TIF Village of Orland Hills
+030950500,tif,TIF Village of Orland Park-Orland Park Place,TIF Village of Orland Park-Orland Park Place
+030950501,tif,TIF Village of Orland Park-Main St/Triangle,TIF Village of Orland Park-Main St/Triangle
+030950502,tif,TIF Village of Orland Park-Downtown,TIF Village of Orland Park-Downtown
+030960500,tif,TIF Village of Palatine,TIF Village of Palatine
+030960501,tif,TIF Village of Palatine-Downtown,TIF Village of Palatine-Downtown
+030960502,tif,TIF Village of Palatine-Rand/Dundee Center,TIF Village of Palatine-Rand/Dundee Center
+030960503,tif,TIF Village of Palatine-Rand Rd,TIF Village of Palatine-Rand Rd
+030960504,tif,TIF Village of Palatine-Rand Rd/Lake Cook,TIF Village of Palatine-Rand Rd/Lake Cook
+030960505,tif,TIF Village of Palatine-2024 Dundee Rd & Il5,TIF Village of Palatine-2024 Dundee Rd & Il5
+030970500,tif,TIF-City of Palos Heights,TIF-City of Palos Heights
+030970501,tif,TIF-Palos Heights-127th St,TIF-Palos Heights-127th St
+030970502,tif,TIF City of Palos Heights-Gateway,TIF City of Palos Heights-Gateway
+030970503,tif,TIF City of Palos Heights-127th St/Harle,TIF City of Palos Heights-127th St/Harle
+031000500,tif,TIF Village of Park Forest-Downtown,TIF Village of Park Forest-Downtown
+031000501,tif,TIF-Park Forest-Town Center,TIF-Park Forest-Town Center
+031000502,tif,TIF Village of Park Forest-Norwood Square,TIF Village of Park Forest-Norwood Square
+031010500,tif,TIF City of Park Ridge-Dempster Ave/Western,TIF City of Park Ridge-Dempster Ave/Western
+031010501,tif,TIF City of Park Ridge-Uptown,TIF City of Park Ridge-Uptown
+031020500,tif,TIF Village of Phoenix,TIF Village of Phoenix
+031020501,tif,TIF Village of Phoenix-151st St/Wallace St,TIF Village of Phoenix-151st St/Wallace St
+031020502,tif,TIF Village of Phoenix-Northern Phoenix,TIF Village of Phoenix-Northern Phoenix
+031030500,tif,TIF Village of Posen-Sibley Blvd,TIF Village of Posen-Sibley Blvd
+031030501,tif,TIF Village of Posen-2,TIF Village of Posen-2
+031040500,tif,TIF City of Prospect Heights,TIF City of Prospect Heights
+031040501,tif,TIF City of Prospect Heights-Palatine Rd,TIF City of Prospect Heights-Palatine Rd
+031040503,tif,TIF City of Prospect Heights-Pros Pt/Mui,TIF City of Prospect Heights-Pros Pt/Mui
+031050500,tif,TIF Village of Richton Park-Crossings,TIF Village of Richton Park-Crossings
+031050501,tif,TIF-Richton Park-Industrial,TIF-Richton Park-Industrial
+031050502,tif,TIF Village of Richton Park-Governor'S Hwy,TIF Village of Richton Park-Governor'S Hwy
+031050503,tif,TIF Village of Richton Park-Sauk Trail/I 57,TIF Village of Richton Park-Sauk Trail/I 57
+031050504,tif,TIF Village of Richton Park-Lakewood 5,TIF Village of Richton Park-Lakewood 5
+031050505,tif,TIF Village of Richton Park-Sauk Tr/Gov Hwy,TIF Village of Richton Park-Sauk Tr/Gov Hwy
+031050506,tif,TIF Village of Richton Park-Town Center,TIF Village of Richton Park-Town Center
+031050507,tif,TIF Village of Richton Park-Sauk West Corrid,TIF Village of Richton Park-Sauk West Corrid
+031060500,tif,TIF Village of River Forest,TIF Village of River Forest
+031060501,tif,TIF Village of River Forest-Madison Street,TIF Village of River Forest-Madison Street
+031060502,tif,TIF Village of River Forest-North Ave,TIF Village of River Forest-North Ave
+031070500,tif,TIF Village of River Grove-Belmont Ave/Thatcher,TIF Village of River Grove-Belmont Ave/Thatcher
+031070501,tif,TIF Village of River Grove-Downtown/Grand Ave.,TIF Village of River Grove-Downtown/Grand Ave.
+031070502,tif,TIF Village of River Grove-3,TIF Village of River Grove-3
+031070503,tif,TIF Village of River Grove-Grand/Thatcher,TIF Village of River Grove-Grand/Thatcher
+031070504,tif,TIF Village of River Grove-Northeast,TIF Village of River Grove-Northeast
+031080500,tif,TIF Village of Riverdale-Northeast Riverdale,TIF Village of Riverdale-Northeast Riverdale
+031080501,tif,TIF Village of Riverdale-Northwest,TIF Village of Riverdale-Northwest
+031080502,tif,TIF Village of Riverdale-3,TIF Village of Riverdale-3
+031080503,tif,TIF Village of Riverdale-W Ind/Ashland/138th,TIF Village of Riverdale-W Ind/Ashland/138th
+031080504,tif,TIF Village of Riverdale-Central Ind/138 Ste,TIF Village of Riverdale-Central Ind/138 Ste
+031100500,tif,TIF Village of Robbins,TIF Village of Robbins
+031110500,tif,TIF City of Rolling Meadows,TIF City of Rolling Meadows
+031110501,tif,TIF City of Rolling Meadows-Kirchoff/Owl,TIF City of Rolling Meadows-Kirchoff/Owl
+031110502,tif,"TIF City of Rolling Meadows #3","TIF City of Rolling Meadows #3"
+031110503,tif,TIF City of Rolling Meadows-Golf Rd Cons,TIF City of Rolling Meadows-Golf Rd Cons
+031120500,tif,TIF Village of Roselle-North Roselle Rd Corr,TIF Village of Roselle-North Roselle Rd Corr
+031130500,tif,TIF Village of Rosemont-1,TIF Village of Rosemont-1
+031130501,tif,TIF-Rosemont-Higgins/Mannheim,TIF-Rosemont-Higgins/Mannheim
+031130502,tif,TIF Village of Rosemont-River Rd,TIF Village of Rosemont-River Rd
+031130503,tif,TIF Village of Rosemont-South River Rd,TIF Village of Rosemont-South River Rd
+031130504,tif,TIF Village of Rosemont-5,TIF Village of Rosemont-5
+031130505,tif,TIF Village of Rosemont-Higgins/River Rd 6,TIF Village of Rosemont-Higgins/River Rd 6
+031130506,tif,TIF Village of Rosemont-Higgins/Mannheim 7,TIF Village of Rosemont-Higgins/Mannheim 7
+031130507,tif,TIF Village of Rosemont-Balmoral/Pearl 8,TIF Village of Rosemont-Balmoral/Pearl 8
+031130508,tif,TIF Village of Rosemont-Balmoral/River Rd 9,TIF Village of Rosemont-Balmoral/River Rd 9
+031140500,tif,TIF Village of Sauk Village-Sauk Plaza,TIF Village of Sauk Village-Sauk Plaza
+031140501,tif,TIF Village of Sauk Village-2,TIF Village of Sauk Village-2
+031140502,tif,TIF Village of Sauk Village-3,TIF Village of Sauk Village-3
+031140503,tif,TIF Village of Sauk Village-4,TIF Village of Sauk Village-4
+031150500,tif,TIF Village of Schaumburg-1/Olde Schaumburg,TIF Village of Schaumburg-1/Olde Schaumburg
+031150501,tif,TIF Village of Schaumburg-Star Line / T.O.D.,TIF Village of Schaumburg-Star Line / T.O.D.
+031150502,tif,TIF Village of Schaumburg-North Schaumburg,TIF Village of Schaumburg-North Schaumburg
+031150503,tif,TIF Village of Schaumburg-Experior,TIF Village of Schaumburg-Experior
+031150504,tif,TIF Village of Schaumburg-Centex,TIF Village of Schaumburg-Centex
+031150505,tif,TIF Village of Schaumburg-390 Gateway,TIF Village of Schaumburg-390 Gateway
+031160500,tif,TIF Village of Schiller Park-West Gateway,TIF Village of Schiller Park-West Gateway
+031160501,tif,TIF Village of Schiller Park-Irving Park/Kolze,TIF Village of Schiller Park-Irving Park/Kolze
+031160502,tif,TIF Village of Schiller Park-Lawrence/25th A,TIF Village of Schiller Park-Lawrence/25th A
+031160503,tif,TIF Village of Schiller Park-West Gateway 2,TIF Village of Schiller Park-West Gateway 2
+031170500,tif,TIF-Skokie-Church/East,TIF-Skokie-Church/East
+031170501,tif,TIF-Skokie-Touhy/Carpenter,TIF-Skokie-Touhy/Carpenter
+031170502,tif,TIF Village of Skokie-Downtown,TIF Village of Skokie-Downtown
+031170503,tif,TIF Village of Skokie-Dwtwn Science & Tech,TIF Village of Skokie-Dwtwn Science & Tech
+031170504,tif,TIF Village of Skokie-West Dempster,TIF Village of Skokie-West Dempster
+031170505,tif,TIF Village of Skokie-Oakton/Niles,TIF Village of Skokie-Oakton/Niles
+031190500,tif,TIF Village of South Chicago Hts-Chi Rd/Sauk Trail,TIF Village of South Chicago Hts-Chi Rd/Sauk Trail
+031190501,tif,TIF Village of South Chicago Heights-2,TIF Village of South Chicago Heights-2
+031190502,tif,TIF Village of South Chicago Heights-3,TIF Village of South Chicago Heights-3
+031190503,tif,TIF Village of South Chicago Heights-4,TIF Village of South Chicago Heights-4
+031190504,tif,TIF Village of South Chicago Heights-5,TIF Village of South Chicago Heights-5
+031200500,tif,TIF Village of South Holland-Interstate 80,TIF Village of South Holland-Interstate 80
+031200501,tif,TIF Village of South Holland-Route 6/South P,TIF Village of South Holland-Route 6/South P
+031200502,tif,TIF Village of South Holland-South Sub Comm,TIF Village of South Holland-South Sub Comm
+031200503,tif,TIF Village of South Holland-Center East,TIF Village of South Holland-Center East
+031200504,tif,TIF Village of South Holland-Downtown,TIF Village of South Holland-Downtown
+031200505,tif,TIF Village of South Holland-Gateway East,TIF Village of South Holland-Gateway East
+031200506,tif,TIF Village of South Holland-I-94 South,TIF Village of South Holland-I-94 South
+031200507,tif,TIF Village of South Holland-Izd Zone A,TIF Village of South Holland-Izd Zone A
+031200508,tif,TIF Village of South Holland-Gateway West,TIF Village of South Holland-Gateway West
+031200509,tif,TIF Village of South Holland-I-294 Tollview,TIF Village of South Holland-I-294 Tollview
+031200510,tif,TIF Village of South Holland-Vincennes Armor,TIF Village of South Holland-Vincennes Armor
+031210500,tif,TIF Village of Steger,TIF Village of Steger
+031210501,tif,TIF Village of Steger-30th St/Loverock Ave,TIF Village of Steger-30th St/Loverock Ave
+031210502,tif,TIF Village of Steger-Chicago Road,TIF Village of Steger-Chicago Road
+031220500,tif,TIF Village of Stickney-Cicero & Pershing,TIF Village of Stickney-Cicero & Pershing
+031220501,tif,TIF Village of Stickney-Harlem & Pershing,TIF Village of Stickney-Harlem & Pershing
+031230500,tif,TIF Village of Stone Park-North Ave/31st Ave,TIF Village of Stone Park-North Ave/31st Ave
+031240500,tif,TIF Village of Streamwood-Buttitta Dr/Francis Av,TIF Village of Streamwood-Buttitta Dr/Francis Av
+031250500,tif,TIF-Summit-West Summit,TIF-Summit-West Summit
+031250501,tif,TIF Village of Summit-63rd St/Archer Ave,TIF Village of Summit-63rd St/Archer Ave
+031250502,tif,TIF Village of Summit-63rd Pl,TIF Village of Summit-63rd Pl
+031250503,tif,TIF Village of Summit-59th St,TIF Village of Summit-59th St
+031250504,tif,TIF Village of Summit-South Harlem Ave,TIF Village of Summit-South Harlem Ave
+031260500,tif,TIF Village of Thornton,TIF Village of Thornton
+031260501,tif,TIF Village of Thornton-Downtown,TIF Village of Thornton-Downtown
+031260502,tif,TIF Village of Thornton-Blackstone,TIF Village of Thornton-Blackstone
+031260503,tif,"TIF Village of Thornton-Downtown #3","TIF Village of Thornton-Downtown #3"
+031270500,tif,TIF Village of Tinley Park,TIF Village of Tinley Park
+031270501,tif,TIF Village of Tinley Park-Main St North,TIF Village of Tinley Park-Main St North
+031270502,tif,TIF Village of Tinley Park-Main St South,TIF Village of Tinley Park-Main St South
+031270503,tif,TIF Village of Tinley Park-Mental Health Cen,TIF Village of Tinley Park-Mental Health Cen
+031270504,tif,TIF Village of Tinley Park-Legacy,TIF Village of Tinley Park-Legacy
+031270505,tif,TIF Village of Tinley Park-New Bremen,TIF Village of Tinley Park-New Bremen
+031270506,tif,TIF Village of Tinley Park-159th/Harlem,TIF Village of Tinley Park-159th/Harlem
+031290500,tif,TIF Village of Westchester-Cermak/Oxford,TIF Village of Westchester-Cermak/Oxford
+031290501,tif,TIF Village of Westchester-Roosevelt Rd Corr,TIF Village of Westchester-Roosevelt Rd Corr
+031300500,tif,TIF Village of Western Springs-Downtown Sout,TIF Village of Western Springs-Downtown Sout
+031300501,tif,TIF Village of Western Springs-Downtown Nort,TIF Village of Western Springs-Downtown Nort
+031310500,tif,TIF Village of Wheeling-Milwaukee Ave Corridor,TIF Village of Wheeling-Milwaukee Ave Corridor
+031310501,tif,TIF Village of Wheeling-Milwaukee/Manchester,TIF Village of Wheeling-Milwaukee/Manchester
+031310502,tif,TIF Village of Wheeling-Milwaukee/Lake-Cook,TIF Village of Wheeling-Milwaukee/Lake-Cook
+031310503,tif,TIF Village of Wheeling-Town Center,TIF Village of Wheeling-Town Center
+031310504,tif,TIF Village of Wheeling-Southeast,TIF Village of Wheeling-Southeast
+031310505,tif,TIF Village of Wheeling-Southeast Ii,TIF Village of Wheeling-Southeast Ii
+031310506,tif,TIF Village of Wheeling-Town Center Ii,TIF Village of Wheeling-Town Center Ii
+031320500,tif,TIF Village of Willow Springs-Village Center,TIF Village of Willow Springs-Village Center
+031320501,tif,TIF Village of Willow Springs-District No. 2,TIF Village of Willow Springs-District No. 2
+031350500,tif,TIF-Village of Worth,TIF-Village of Worth
+031350501,tif,TIF Village of Worth-111th St/Toll Rd,TIF Village of Worth-111th St/Toll Rd

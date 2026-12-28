@@ -1,0 +1,39 @@
+tax_code_prefix,township,township_agency,unincorporated_label
+10,Barrington,020010000,Unic. Barrington
+11,Berwyn,020020000,Unic. Berwyn
+12,Bloom,020030000,Unic. Bloom
+13,Bremen,020040000,Unic. Bremen
+14,Calumet,020050000,Unic. Calumet
+15,Cicero,020060000,""
+16,Elk Grove,020070000,Unic. Elk Grove
+17,Evanston,020080000,Unic. Evanston
+18,Hanover,020090000,Unic. Hanover
+19,Lemont,020100000,Unic. Lemont
+20,Leyden,020110000,Unic. Leyden
+21,Lyons,020120000,Unic. Lyons
+22,Maine,020130000,Unic. Maine
+23,New Trier,020140000,Unic. New Trier
+24,Niles,020150000,Unic. Niles
+25,Northfield,020160000,Unic. Northfield
+26,Norwood Park,020170000,Unic. Norwood Park
+27,Oak Park,020180000,Unic. Oak Park
+28,Orland,020190000,Unic. Orland
+29,Palatine,020200000,Unic. Palatine
+30,Palos,020210000,Unic. Palos
+31,Proviso,020220000,Unic. Proviso
+32,Rich,020230000,Unic. Rich
+33,River Forest,020240000,Unic. River Forest
+34,Riverside,020250000,Unic. Riverside
+35,Schaumburg,020260000,Unic. Schaumburg
+36,Stickney,020270000,Unic. Stickney
+37,Thornton,020280000,Unic. Thornton
+38,Wheeling,020290000,Unic. Wheeling
+39,Worth,020300000,Unic. Worth
+70,Hyde Park,"",""
+71,Jefferson,"",""
+72,Lake,"",""
+73,Lake View,"",""
+74,North Chicago,"",""
+75,Rogers Park,"",""
+76,South Chicago,"",""
+77,West Chicago,"",""

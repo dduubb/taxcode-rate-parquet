@@ -1,0 +1,19 @@
+tax_year,tax_code,agency_number,agency_name,action,old_rate,new_rate,reason
+2002,36082,030160126,City of Burbank Special Service Area #30,set_rate,0,0.964,Legacy file shows 0 for both rates; 0.964 is the composite rate 8.925 less the other agencies (7.961). Matches the office table.
+2017,13027,030110506,TIF City of Blue Island-7,add_tif,,,Listed in the Clerk's 2017 TIF distribution summary but missing from the tax code agency rates file
+2025,12265,030680507,TIF Village of Lansing-South Burnham Ave,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,12266,030680507,TIF Village of Lansing-South Burnham Ave,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,12267,031190504,TIF Village of South Chicago Heights-5,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,12268,031190504,TIF Village of South Chicago Heights-5,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,20289,031130508,TIF Village of Rosemont-Balmoral/River Rd 9,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,20290,030370505,TIF Village of Elmwood Park-West Belmont,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,28107,030950502,TIF Village of Orland Park-Downtown,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,30091,030540501,TIF City of Hickory Hills-Sabre Woods,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,30092,030540501,TIF City of Hickory Hills-Sabre Woods,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,35124,031150505,TIF Village of Schaumburg-390 Gateway,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,35125,031150505,TIF Village of Schaumburg-390 Gateway,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,35126,031150504,TIF Village of Schaumburg-Centex,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,37345,030680508,TIF Village of Lansing-North Torrence Ave,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,37346,030680508,TIF Village of Lansing-North Torrence Ave,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,37347,030600511,TIF Village of Homewood-North Halsted,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file
+2025,37348,030600511,TIF Village of Homewood-North Halsted,add_tif,,,Listed in the Clerk's 2025 TIF distribution summary but missing from the tax code agency rates file

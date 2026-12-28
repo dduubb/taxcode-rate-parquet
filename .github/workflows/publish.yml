@@ -1,0 +1,67 @@
+name: Publish tax code rates
+
+# Tests the code, rebuilds the table from inputs/ and reference/, checks it, and commits output/.
+# If a test or check fails, output/ is not changed; the run's summary says why.
+
+on:
+  push:
+    branches: [main]
+    paths: ["inputs/**", "reference/**", "taxcode_rates/**", "tests/**", "sql/**",
+            "requirements*.txt", ".github/workflows/publish.yml"]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      fetch:
+        description: "First download new years from the Clerk's site"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+
+      - run: pip install -r requirements-dev.txt
+
+      - name: Lint and type check
+        run: |
+          ruff format --check .
+          ruff check .
+          mypy
+
+      - name: Download new years from the Clerk
+        if: github.event_name == 'workflow_dispatch' && inputs.fetch
+        run: python -m taxcode_rates fetch | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Build and check
+        run: |
+          set -o pipefail
+          python -m taxcode_rates build 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Tests, including the published values
+        run: python -m pytest -q
+
+      - name: Commit the result
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add inputs reference output
+          git diff --cached --quiet && echo "Nothing changed." && exit 0
+          git commit -m "Publish tax code rates"
+          git push
